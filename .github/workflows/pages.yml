@@ -48,7 +48,7 @@ jobs:
             .toolchain/gb-studio/node_modules
             .toolchain/gb-studio/out/cli
             .toolchain/gb-studio/buildTools
-          key: gbstudio-linux-node22-${{ env.GB_STUDIO_REVISION }}-v1
+          key: gbstudio-linux-node22-${{ env.GB_STUDIO_REVISION }}-gbdk450-v2
       - name: Prepare the official compiler
         if: steps.compiler-cache.outputs.cache-hit != 'true'
         working-directory: .toolchain/gb-studio
@@ -57,8 +57,17 @@ jobs:
           NO_TYPE_CHECKING: '1'
           YARN_IGNORE_PATH: '1'
         run: |
-          npm install --global yarn@1.22.22
-          yarn install --frozen-lockfile --non-interactive --ignore-engines
+          corepack enable
+          corepack prepare yarn@4.4.1 --activate
+          yarn install --immutable
+          # Match dependencies.lock; upstream's moving latest URL now targets 4.6.
+          python - <<'PY'
+          from pathlib import Path
+          path = Path('src/scripts/fetchDependencies.ts')
+          text = path.read_text()
+          assert 'releases/latest/download/' in text
+          path.write_text(text.replace('releases/latest/download/', 'releases/download/4.5.0/'))
+          PY
           npm run fetch-deps
           npm run make:cli
       - name: Compile the current game source for browsers
