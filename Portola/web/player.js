@@ -22,10 +22,14 @@ fullscreen.addEventListener("click", async () => {
     if (document.fullscreenElement) {
       await document.exitFullscreen();
     } else {
-      await frame.requestFullscreen();
+      await document.querySelector('main').requestFullscreen();
     }
     frame.focus();
   } catch {
     fullscreen.textContent = "Fullscreen unavailable";
   }
+});
+
+document.addEventListener('fullscreenchange', () => {
+  fullscreen.textContent = document.fullscreenElement ? 'Exit fullscreen ↙' : 'Fullscreen ↗';
 });
