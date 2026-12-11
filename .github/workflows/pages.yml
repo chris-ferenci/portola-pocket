@@ -60,13 +60,13 @@ jobs:
           corepack enable
           corepack prepare yarn@4.4.1 --activate
           yarn install --immutable
-          # Match dependencies.lock; upstream's moving latest URL now targets 4.6.
+          # Verify the release keeps GBDK pinned, never a moving latest URL.
           python - <<'PY'
           from pathlib import Path
           path = Path('src/scripts/fetchDependencies.ts')
           text = path.read_text()
-          assert 'releases/latest/download/' in text
-          path.write_text(text.replace('releases/latest/download/', 'releases/download/4.5.0/'))
+          assert 'releases/latest/download/' not in text
+          assert 'releases/download/4.5.0/gbdk-linux64.tar.gz' in text
           PY
           npm run fetch-deps
           npm run make:cli
