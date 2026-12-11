@@ -48,12 +48,11 @@ jobs:
             .toolchain/gb-studio/node_modules
             .toolchain/gb-studio/out/cli
             .toolchain/gb-studio/buildTools
-          key: gbstudio-linux-node22-${{ env.GB_STUDIO_REVISION }}-gbdk450-v2
+          key: gbstudio-linux-node22-${{ env.GB_STUDIO_REVISION }}-gbdk450-v3
       - name: Prepare the official compiler
         if: steps.compiler-cache.outputs.cache-hit != 'true'
         working-directory: .toolchain/gb-studio
         env:
-          ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
           NO_TYPE_CHECKING: '1'
           YARN_IGNORE_PATH: '1'
         run: |
