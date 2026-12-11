@@ -1,6 +1,7 @@
 .DS_Store
 __pycache__/
 *.pyc
+.toolchain/
 Portola/build/
 Portola/save-states/
 Portola/captures/

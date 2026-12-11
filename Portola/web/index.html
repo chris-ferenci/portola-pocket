@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0015ff">
+    <meta name="description" content="Explore Portola Pocket: create your avatar, find the stages and challenge DJ Orbit to a dance battle. Play free in your browser.">
+    <title>Play Portola Pocket</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="player.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="wordmark" href="./">PORTOLA <span>POCKET</span></a>
+      <a class="source" href="https://github.com/chris-ferenci/portola-pocket">GitHub ↗</a>
+    </header>
+    <main>
+      <section class="player" aria-label="Portola Pocket game">
+        <div class="launch" id="launch">
+          <p class="eyebrow">PIER 80 · SAN FRANCISCO</p>
+          <h1>Your festival.<br>Your little world.</h1>
+          <p>Pick a look. Explore the stages.<br>Find your next dance battle.</p>
+          <button id="play" type="button">Play Portola Pocket <span aria-hidden="true">▶</span></button>
+          <p class="note">Sound starts when you interact with the game.</p>
+        </div>
+        <iframe id="game" title="Portola Pocket playable game" data-src="game/index.html" allow="autoplay; fullscreen; gamepad" hidden></iframe>
+        <noscript>Enable JavaScript to play Portola Pocket.</noscript>
+      </section>
+      <div class="toolbar">
+        <p><span>Move</span> Arrow keys <span>A</span> Z <span>B</span> X <span>Menu</span> Enter</p>
+        <button id="fullscreen" type="button" hidden>Fullscreen ↗</button>
+      </div>
+      <p class="help">On mobile, use the on-screen controls. Save from the in-game menu; progress stays in this browser. Music and lights can be changed in Settings.</p>
+    </main>
+    <footer>An unofficial festival game by Chris Ferenci. Made for Game Boy Color. <a href="https://www.gbstudio.dev/">Built with GB Studio.</a></footer>
+  </body>
+</html>

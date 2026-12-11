@@ -1,0 +1,85 @@
+name: Build and publish Portola Pocket
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Official GB Studio v4.3.3. Update deliberately, rather than following latest.
+  GB_STUDIO_REVISION: 7d49d5d36739b3a68b2fc302019eb9bd473b93da
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check game logic and map imports
+        run: |
+          python -m pip install Pillow==11.3.0
+          python -m unittest discover -s Portola/tools -p 'test_*.py'
+      - name: Check out the official compiler
+        uses: actions/checkout@v4
+        with:
+          repository: chrismaltby/gb-studio
+          ref: ${{ env.GB_STUDIO_REVISION }}
+          path: .toolchain/gb-studio
+          submodules: recursive
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cache the pinned compiler
+        id: compiler-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .toolchain/gb-studio/node_modules
+            .toolchain/gb-studio/out/cli
+            .toolchain/gb-studio/buildTools
+          key: gbstudio-linux-node22-${{ env.GB_STUDIO_REVISION }}-v1
+      - name: Prepare the official compiler
+        if: steps.compiler-cache.outputs.cache-hit != 'true'
+        working-directory: .toolchain/gb-studio
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+          NO_TYPE_CHECKING: '1'
+        run: |
+          npm install --global yarn@1.22.22
+          yarn install --frozen-lockfile --non-interactive --ignore-engines
+          npm run fetch-deps
+          npm run make:cli
+      - name: Compile the current game source for browsers
+        run: node .toolchain/gb-studio/out/cli/gb-studio-cli.js make:web Portola/project.gbsproj Portola/build/pages/game
+      - name: Prepare and validate the playable site
+        run: python Portola/tools/prepare_pages.py Portola/build/pages --revision "$GITHUB_SHA"
+      - name: Upload playable site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: Portola/build/pages
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
