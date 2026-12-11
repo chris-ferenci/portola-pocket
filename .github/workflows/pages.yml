@@ -55,6 +55,7 @@ jobs:
         env:
           ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
           NO_TYPE_CHECKING: '1'
+          YARN_IGNORE_PATH: '1'
         run: |
           npm install --global yarn@1.22.22
           yarn install --frozen-lockfile --non-interactive --ignore-engines
