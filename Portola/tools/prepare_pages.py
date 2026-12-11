@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 import shutil
 from html.parser import HTMLParser
 from pathlib import Path
@@ -21,6 +22,8 @@ class Assets(HTMLParser):
 
 
 def prepare(output, revision):
+    if not re.fullmatch(r'[A-Za-z0-9_-]{1,80}', revision):
+        raise ValueError('Invalid source revision')
     game = output / 'game'
     config = json.loads((game / 'gbstudio.json').read_text())
     rom_path = game / config['rom']
@@ -36,6 +39,17 @@ def prepare(output, revision):
     for path in source.iterdir():
         if path.is_file():
             shutil.copy2(path, output / path.name)
+    # A new directory makes every ROM/runtime URL unique to this source commit.
+    # This also prevents a cached engine from being paired with a newer ROM.
+    release = output / f'game-{revision}'
+    game.rename(release)
+    game = release
+    index = output / 'index.html'
+    html = index.read_text()
+    html = html.replace('data-src="game/index.html"', f'data-src="{game.name}/index.html"')
+    html = html.replace('href="style.css"', f'href="style.css?v={revision}"')
+    html = html.replace('src="player.js"', f'src="player.js?v={revision}"')
+    index.write_text(html)
     (output / '.nojekyll').touch()
     (output / 'build.json').write_text(json.dumps({
         'revision': revision,
