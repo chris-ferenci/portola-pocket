@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "7e78f0e3-acb8-5e52-995f-e61fb358464d",
+  "name": "Ship Coral",
+  "colors": [
+    "FFE0CF",
+    "FF987E",
+    "B93F67",
+    "381A3C"
+  ],
+  "defaultName": "Warehouse interior / Ship Coral",
+  "defaultColors": [
+    "FBE9C8",
+    "ECAA87",
+    "B86D68",
+    "3F3B4C"
+  ]
+}

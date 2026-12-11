@@ -1,0 +1,406 @@
+{
+  "_resourceType": "actor",
+  "id": "a17fac27-93f3-5727-8f39-8ea63dcc6911",
+  "_index": 1,
+  "symbol": "actor_warehouse_dancer",
+  "prefabId": "",
+  "name": "Warehouse dancer",
+  "coordinateType": "tiles",
+  "x": 23,
+  "y": 20,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {
+        "__portolaProgress": true
+      },
+      "id": "10d220ee-f7f4-5511-ab25-13bdea783f4c"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Feel that bass.\nSee you at the\nnext stage!"
+      },
+      "id": "4ce53479-60b6-5f5b-a1fa-bd50ada65c4a"
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 16,
+        "__portolaProgress": true
+      },
+      "id": "648dea87-099c-59ef-a62a-5668fb328e16"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "STAMPS",
+        "x": 1,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "a74297ee-1e7b-5a48-ac2b-fafe9f6ccca8"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "RACCOON",
+        "x": 11,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "590e3509-b0c7-5d66-a641-bb7c87485391"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$0090$ RB",
+        "x": 11,
+        "y": 1,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "8507e42c-6272-5eda-bf97-3894e7ccc7bc"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "P",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "d6239977-d6ae-5a83-833f-012b7ea8bd96"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "d395491f-1cc8-51b4-82e3-55cc23987db1"
+          }
+        ]
+      },
+      "id": "23a2e36f-8f46-55bc-a83a-2a45d56de3f6"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "W",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "1bcf304e-1290-5933-9a50-b1353c07bb37"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "da416870-e478-52f3-9131-407e01050073"
+          }
+        ]
+      },
+      "id": "ba1ed089-4aab-5426-a0cd-14dc0630886e"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "12"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "S",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "004a4956-7430-5e06-aa30-c2cf82f2694f"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "0d39ea80-819d-5d49-89e0-d63d98210f73"
+          }
+        ]
+      },
+      "id": "28ba7d49-df7a-5308-ae40-1ffdaa908118"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "11"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "C",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "8a4a6bd3-262a-5483-ad83-dff377d3eb02"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "bc1cc0ad-5295-5947-a684-30984b662b55"
+          }
+        ]
+      },
+      "id": "42eed5a6-8e88-56b2-823e-c49c39773725"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "14"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "D",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "c6c73d95-be97-55ac-9e83-c44cec03521e"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "56fe680d-57cf-5210-8eb6-756197381a75"
+          }
+        ]
+      },
+      "id": "a8a3e94c-a49c-5f8c-8e9f-2f13d0e35ee5"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "id": "3fb145bc-eba0-56af-ad02-cb6074b3122f",
+      "command": "EVENT_ACTOR_SET_DIRECTION",
+      "args": {
+        "actorId": "$self$",
+        "direction": {
+          "type": "direction",
+          "value": "left"
+        }
+      }
+    },
+    {
+      "id": "ab4058d5-323b-5ef7-b23a-fb2d8fabc446",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 20
+        }
+      }
+    },
+    {
+      "id": "2a76f0ac-8162-54d9-afe7-101e43b9e4f9",
+      "command": "EVENT_ACTOR_SET_DIRECTION",
+      "args": {
+        "actorId": "$self$",
+        "direction": {
+          "type": "direction",
+          "value": "down"
+        }
+      }
+    },
+    {
+      "id": "11f2bb1e-1c4b-507a-b8e4-7eb9ff336626",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 20
+        }
+      }
+    },
+    {
+      "id": "15f67e58-63a7-59b8-b8ec-f8d831272cec",
+      "command": "EVENT_ACTOR_SET_DIRECTION",
+      "args": {
+        "actorId": "$self$",
+        "direction": {
+          "type": "direction",
+          "value": "right"
+        }
+      }
+    },
+    {
+      "id": "dbcf34f5-12cf-5524-ac9d-ae037eacb70c",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 20
+        }
+      }
+    },
+    {
+      "id": "24acb920-a1cb-5592-af28-b4577d9b0973",
+      "command": "EVENT_ACTOR_SET_DIRECTION",
+      "args": {
+        "actorId": "$self$",
+        "direction": {
+          "type": "direction",
+          "value": "down"
+        }
+      }
+    },
+    {
+      "id": "ffc6efda-5463-567d-8f93-b11d6a521173",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 20
+        }
+      }
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

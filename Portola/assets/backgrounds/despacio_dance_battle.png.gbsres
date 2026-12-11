@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "91d51422-61b4-5f7e-bd0f-e27947614d32",
+  "name": "Despacio / Dance Battle",
+  "symbol": "bg_despacio_dance_battle",
+  "tileColors": "",
+  "filename": "despacio_dance_battle.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

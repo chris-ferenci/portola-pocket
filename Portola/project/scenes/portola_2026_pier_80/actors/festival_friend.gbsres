@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "31caf6a9-bddc-5bc2-be54-9b2af27b0a57",
+  "_index": 11,
+  "symbol": "actor_festival_friend",
+  "prefabId": "",
+  "name": "Festival friend",
+  "coordinateType": "tiles",
+  "x": 24,
+  "y": 25,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "0d728432-5954-4c50-babe-e2d56429c719",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Meet me by the\ncrane after\nthat last set!"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

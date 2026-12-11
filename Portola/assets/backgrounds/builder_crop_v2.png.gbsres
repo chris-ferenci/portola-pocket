@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "9b807c3b-0627-5ec4-98fa-fd77fcc8d0db",
+  "name": "Builder / crop",
+  "symbol": "bg_builder_crop",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_crop_v2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

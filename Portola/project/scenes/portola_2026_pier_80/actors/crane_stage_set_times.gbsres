@@ -1,0 +1,211 @@
+{
+  "_resourceType": "actor",
+  "id": "54854357-9898-5c72-b74f-1779901af2c6",
+  "_index": 1,
+  "symbol": "actor_crane_stage_set_times",
+  "prefabId": "",
+  "name": "Crane Stage set times",
+  "coordinateType": "tiles",
+  "x": 35,
+  "y": 14,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "88fc6205-f00e-4d34-ae12-66a592a05354",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "11",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "4a09c0f0-a8e2-4e8f-a38e-c0787501f798",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      }
+    },
+    {
+      "id": "80f1da4b-c751-4205-820c-10ae670e5b33",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "6f3da8d5-1269-4cd4-96dd-501513eaefd1",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "CRANE STAGE\nSAT SEP 26\nAll times PDT."
+            }
+          },
+          {
+            "id": "3bb27dbd-7593-45d6-8d42-be3d7f359999",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Erika b2b\nSFCowboy\n13:30-15:10"
+            }
+          },
+          {
+            "id": "6ccbf637-0285-4dac-b1f2-6878b4c97dcc",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Tricky\n15:30-16:30"
+            }
+          },
+          {
+            "id": "153a65c0-4fda-4102-8d57-b2416c95d314",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "nimino\n16:50-17:50"
+            }
+          },
+          {
+            "id": "3742e3c2-1fb8-4cfb-a51d-5c81cce6fd9b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "DJ Shadow\n18:10-19:10"
+            }
+          },
+          {
+            "id": "924eb6f5-fbbc-4e4e-bf6e-cb1fbbe6ae2f",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Fatboy Slim\n19:55-21:25"
+            }
+          },
+          {
+            "id": "9a11cb27-f8ca-4266-a610-f3a75de349e4",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Soulwax\n21:55-22:55"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "27edd281-7497-4083-ad9b-af4dc818d8e9",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "dd652249-4507-45c6-8695-a3722e0516f5",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "CRANE STAGE\nSUN SEP 27\nAll times PDT."
+            }
+          },
+          {
+            "id": "ced737cb-0bc2-4b2a-99b1-e472f6558169",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Torren Foot\n13:30-14:30"
+            }
+          },
+          {
+            "id": "e587cb5b-0ae2-4e81-b30f-89a29c577a71",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Azzecca\n14:30-15:30"
+            }
+          },
+          {
+            "id": "d92fa92a-c610-4096-9fa0-766fcdf5642a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Adela\n15:50-16:30"
+            }
+          },
+          {
+            "id": "6b34feff-cf68-4f2d-b438-36ab0129805c",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Zulan\n16:45-17:35"
+            }
+          },
+          {
+            "id": "842a0658-dcd4-4942-9f2f-996ec3f2c81b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "underscores\n17:50-18:40"
+            }
+          },
+          {
+            "id": "cc664e96-3c8f-49c8-922c-4342a4148ad7",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "NinaJirachi\n19:00-19:50"
+            }
+          },
+          {
+            "id": "bdea82f3-f5c8-48c6-a989-fffa3d1941a6",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "HorsegiirL\n20:10-21:00"
+            }
+          },
+          {
+            "id": "6794c4fd-ca76-42b0-99d1-2fe6da4e9a99",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Parcels\n21:30-22:45"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

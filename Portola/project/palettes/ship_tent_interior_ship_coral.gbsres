@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "bc4f7e6c-a19d-54b3-ab81-5ae3b66a0fd6",
+  "name": "Ship Coral",
+  "colors": [
+    "FFF1E1",
+    "FF945F",
+    "D8495C",
+    "4B2444"
+  ],
+  "defaultName": "Ship Tent interior / Ship Coral",
+  "defaultColors": [
+    "FBE9C8",
+    "ECAA87",
+    "B86D68",
+    "3F3B4C"
+  ]
+}

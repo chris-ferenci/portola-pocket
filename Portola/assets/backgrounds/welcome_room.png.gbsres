@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f5d82841-e5d0-521b-a936-bddc0ce94c0b",
+  "name": "Portola / Welcome room",
+  "symbol": "bg_portola_welcome_room",
+  "tileColors": "0250+002a+014+002+034+002+044+004+014+002+034+002+044+004+014+002+034+002+044+004+014+002+034+002+044+004+014+002+034+002+044+008e+",
+  "filename": "welcome_room.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

@@ -1,0 +1,40 @@
+{
+  "styles": [
+    {
+      "id": "1a1d295c-4677-54da-bfb3-275b1308de05",
+      "name": "Pocket cap",
+      "sourcePath": "artwork/player-simple-v3/cap.png",
+      "assetPath": "assets/sprites/pocket_cap_v3.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-simple-v3/cap.json",
+        "sourceSha256": "cabc2be9b33327a03b125da006665162df8d22893e396ec9aeaf35c25bc3445a",
+        "metadataSha256": "6db0cb91de0cf0a2a61fbad70f024693ca72313d160ae4e5a1932f1d0090103e"
+      }
+    },
+    {
+      "id": "ab26446e-8d74-532c-acd9-7a0625f53a0f",
+      "name": "Pocket crop",
+      "sourcePath": "artwork/player-simple-v3/crop.png",
+      "assetPath": "assets/sprites/pocket_crop_v3.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-simple-v3/crop.json",
+        "sourceSha256": "375b55aadd533fa9cdbba3227af536e0f1d989cdafcfac530be5eeee68689324",
+        "metadataSha256": "a26f9c670ce5057713713344be437b71af0befaf37f98c3c6ba672b245a2e6dd"
+      }
+    },
+    {
+      "id": "43e4ee34-abcf-55cc-9680-956c256fba7f",
+      "name": "Pocket bob",
+      "sourcePath": "artwork/player-simple-v3/bob.png",
+      "assetPath": "assets/sprites/pocket_bob_v3.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-simple-v3/bob.json",
+        "sourceSha256": "08550e69c953529245ebfbc62cd2b5acae7f0da85561d2bcf06dd137dfddeb1f",
+        "metadataSha256": "64a5eb25d95144a228341e4910e08909ffb5659aaf8927f6a068f2188c9f1cb7"
+      }
+    }
+  ]
+}

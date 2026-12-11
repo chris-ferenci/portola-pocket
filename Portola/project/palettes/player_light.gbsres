@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "0d3ed9d1-1ee6-58d2-9d0a-cb7513ab65b9",
+  "name": "Player / Light",
+  "colors": [
+    "D8F8FF",
+    "FFD7B0",
+    "C58B68",
+    "17243F"
+  ],
+  "defaultName": "Player / Light",
+  "defaultColors": [
+    "D8F8FF",
+    "FFD7B0",
+    "C58B68",
+    "17243F"
+  ]
+}

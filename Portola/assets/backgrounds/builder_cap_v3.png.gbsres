@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "0dc6ca66-f980-53b8-9760-29380c65fba2",
+  "name": "Pocket builder / cap",
+  "symbol": "bg_pocket_builder_cap",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_cap_v3.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

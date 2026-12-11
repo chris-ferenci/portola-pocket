@@ -1,0 +1,296 @@
+{
+  "fileKey": "8pi4KscfeEGSfekXS3WoWY",
+  "mapNodeId": "2:262",
+  "sceneId": "cfe0309a-920b-5405-ac40-ff448a7132ca",
+  "width": 384,
+  "height": 384,
+  "solids": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 384,
+      "height": 16,
+      "owner": "World / Ground"
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "width": 8,
+      "height": 368,
+      "owner": "World / Ground"
+    },
+    {
+      "x": 368,
+      "y": 0,
+      "width": 16,
+      "height": 384,
+      "owner": "World / Ground"
+    },
+    {
+      "x": 0,
+      "y": 376,
+      "width": 384,
+      "height": 8,
+      "owner": "World / Ground"
+    },
+    {
+      "x": 24,
+      "y": 32,
+      "width": 128,
+      "height": 80,
+      "owner": "World / Stage / WAREHOUSE"
+    },
+    {
+      "x": 224,
+      "y": 32,
+      "width": 128,
+      "height": 72,
+      "owner": "World / Stage / CRANE"
+    },
+    {
+      "x": 24,
+      "y": 216,
+      "width": 112,
+      "height": 56,
+      "owner": "World / Stage / SHIP TENT"
+    },
+    {
+      "x": 224,
+      "y": 216,
+      "width": 128,
+      "height": 56,
+      "owner": "World / Stage / PIER"
+    },
+    {
+      "x": 320,
+      "y": 112,
+      "width": 8,
+      "height": 48,
+      "owner": "World / Crane structure"
+    },
+    {
+      "x": 280,
+      "y": 112,
+      "width": 64,
+      "height": 8,
+      "owner": "World / Crane structure"
+    },
+    {
+      "x": 24,
+      "y": 136,
+      "width": 64,
+      "height": 32,
+      "owner": "World / Booth / FOOD"
+    },
+    {
+      "x": 96,
+      "y": 136,
+      "width": 64,
+      "height": 32,
+      "owner": "World / Booth / MERCH"
+    },
+    {
+      "x": 232,
+      "y": 320,
+      "width": 64,
+      "height": 32,
+      "owner": "World / Booth / WATER"
+    },
+    {
+      "x": 24,
+      "y": 320,
+      "width": 64,
+      "height": 32,
+      "owner": "World / Booth / STYLE"
+    },
+    {
+      "x": 216,
+      "y": 136,
+      "width": 16,
+      "height": 16,
+      "owner": "World / Planter / 216 / 136"
+    },
+    {
+      "x": 320,
+      "y": 320,
+      "width": 16,
+      "height": 16,
+      "owner": "World / Planter / 320 / 320"
+    },
+    {
+      "x": 104,
+      "y": 312,
+      "width": 16,
+      "height": 16,
+      "owner": "World / Planter / 104 / 312"
+    },
+    {
+      "x": 304,
+      "y": 168,
+      "width": 48,
+      "height": 24,
+      "owner": "World / Disco hideaway"
+    }
+  ],
+  "actors": [
+    {
+      "id": "c28ed808-8a81-59b4-be09-ffd61c19438e",
+      "name": "Gate host",
+      "x": 200,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "31caf6a9-bddc-5bc2-be54-9b2af27b0a57",
+      "name": "Festival friend",
+      "x": 192,
+      "y": 200,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "a04e1944-eefe-5df0-b8f7-97130126198d",
+      "name": "Warehouse set times",
+      "x": 80,
+      "y": 120,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "54854357-9898-5c72-b74f-1779901af2c6",
+      "name": "Crane Stage set times",
+      "x": 280,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "0e542c44-ddf2-531d-a517-f19385e411ba",
+      "name": "Ship Tent set times",
+      "x": 72,
+      "y": 280,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "ab699420-954e-5169-b507-eba46aebb4f6",
+      "name": "Pier Stage set times",
+      "x": 280,
+      "y": 280,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "f7fbe996-effc-5598-9615-8a7314189364",
+      "name": "Food directory",
+      "x": 48,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "79b57a91-f31d-5ab7-bc63-20282f5982ec",
+      "name": "Merch table",
+      "x": 120,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "bdbb35f4-beb0-5e8a-9068-3524c8426b09",
+      "name": "Water station",
+      "x": 256,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "316f678b-fd2f-583b-bc2f-b6aaf2c6ca23",
+      "name": "Style booth",
+      "x": 48,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "fdc607d0-9366-54e5-aa3c-148e7ff68272",
+      "name": "Disco raccoon",
+      "x": 344,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "358337c9-a36e-565d-945f-a9c036e8d7aa",
+      "name": "Despacio set times",
+      "x": 320,
+      "y": 200,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "spawn": {
+    "x": 176,
+    "y": 336,
+    "width": 16,
+    "height": 16
+  },
+  "palettes": [
+    {
+      "id": "10193b63-f400-57f2-9bb0-0e753450ab90",
+      "name": "Concrete",
+      "slot": 0,
+      "colors": [
+        "F4EBCB",
+        "CCD0AE",
+        "6E8277",
+        "233C42"
+      ]
+    },
+    {
+      "id": "f7332088-7716-557d-a4da-22178747e09b",
+      "name": "Portola Yellow",
+      "slot": 1,
+      "colors": [
+        "FFF3B0",
+        "F7CE55",
+        "AB7E37",
+        "263A40"
+      ]
+    },
+    {
+      "id": "62d5c69f-7d9a-5a4f-8264-c061e3cc3308",
+      "name": "Bay Blue",
+      "slot": 2,
+      "colors": [
+        "BCDCD9",
+        "86B8BD",
+        "527E97",
+        "233C55"
+      ]
+    },
+    {
+      "id": "9d6eb408-414d-5e60-9120-1010db49189c",
+      "name": "Warehouse Lilac",
+      "slot": 3,
+      "colors": [
+        "E7DBE8",
+        "C4A9D6",
+        "7E739D",
+        "30334C"
+      ]
+    },
+    {
+      "id": "5ee012b6-abe6-5837-bc51-2f9c3622dda2",
+      "name": "Ship Coral",
+      "slot": 4,
+      "colors": [
+        "FBE9C8",
+        "ECAA87",
+        "B86D68",
+        "3F3B4C"
+      ]
+    }
+  ]
+}

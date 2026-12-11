@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "32b25546-8cc9-5943-8c63-e98f80be56f0",
+  "name": "Portola Blue",
+  "colors": [
+    "D8F6FF",
+    "53B6FF",
+    "153C89",
+    "080F3B"
+  ],
+  "defaultName": "Despacio interior / Warehouse Lilac",
+  "defaultColors": [
+    "E7DBE8",
+    "C4A9D6",
+    "7E739D",
+    "30334C"
+  ]
+}

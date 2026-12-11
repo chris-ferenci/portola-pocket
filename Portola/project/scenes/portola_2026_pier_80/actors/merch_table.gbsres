@@ -1,0 +1,184 @@
+{
+  "_resourceType": "actor",
+  "id": "79b57a91-f31d-5ab7-bc63-20282f5982ec",
+  "_index": 6,
+  "symbol": "actor_merch_table",
+  "prefabId": "",
+  "name": "Merch table",
+  "coordinateType": "tiles",
+  "x": 15,
+  "y": 22,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "d3acd30e-d515-463d-8b6b-680a30bede21",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "MERCH / DEMO\nSample catalog.\nStock",
+          "unverified."
+        ]
+      }
+    },
+    {
+      "id": "a28b82ec-3027-4f2a-8fff-1199754d8d23",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 5,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Festival tee",
+        "option2": "Hoodie",
+        "option3": "Poster",
+        "option4": "Cap",
+        "option5": "Close"
+      }
+    },
+    {
+      "id": "64e7d6af-ec3f-423e-bcb9-62370c3166f5",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "96bd9ef1-fb18-4d5c-bbf6-a630a57e358e",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "FESTIVAL TEE\nPreview item.\nNo purchase",
+                "here."
+              ]
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "c8378351-aed1-4fb4-8f22-df54c93e9ef5",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "d2bf446d-da43-49c8-a20f-7f1603ceb714",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "HOODIE\nPreview item.\nNo purchase",
+                "here."
+              ]
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "fb513fc4-13b0-4add-8c46-d1a94289da97",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "77381064-be58-410c-97d0-5259ff11035b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "POSTER\nPreview item.\nNo purchase",
+                "here."
+              ]
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "d7af3f0f-3ed1-449e-a7e3-4fb156fc4c8a",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 4
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "807166e9-aef1-4177-a1bd-edea1e4816a9",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "CAP\nPreview item.\nNo purchase",
+                "here."
+              ]
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

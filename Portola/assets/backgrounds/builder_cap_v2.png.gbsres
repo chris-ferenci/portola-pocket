@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "49cef8e8-992c-5825-bd9e-ecdc0fbf65b9",
+  "name": "Builder / cap",
+  "symbol": "bg_builder_cap",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_cap_v2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

@@ -1,0 +1,1962 @@
+{
+  "fileKey": "8pi4KscfeEGSfekXS3WoWY",
+  "sessionId": "39984328-34c9-4f0b-aed5-66448e3c282a",
+  "boardNodeId": "9:515",
+  "palettes": [
+    {
+      "id": "10193b63-f400-57f2-9bb0-0e753450ab90",
+      "name": "Harbor Stone"
+    },
+    {
+      "id": "f7332088-7716-557d-a4da-22178747e09b",
+      "name": "Sage and Slate"
+    },
+    {
+      "id": "62d5c69f-7d9a-5a4f-8264-c061e3cc3308",
+      "name": "Bay Blue"
+    },
+    {
+      "id": "9d6eb408-414d-5e60-9120-1010db49189c",
+      "name": "Portola Blue"
+    },
+    {
+      "id": "5ee012b6-abe6-5837-bc51-2f9c3622dda2",
+      "name": "Ship Coral"
+    }
+  ],
+  "variables": [
+    {
+      "slot": 0,
+      "shade": 0,
+      "id": "VariableID:2:44"
+    },
+    {
+      "slot": 0,
+      "shade": 1,
+      "id": "VariableID:2:45"
+    },
+    {
+      "slot": 0,
+      "shade": 2,
+      "id": "VariableID:2:46"
+    },
+    {
+      "slot": 0,
+      "shade": 3,
+      "id": "VariableID:2:47"
+    },
+    {
+      "slot": 1,
+      "shade": 0,
+      "id": "VariableID:2:48"
+    },
+    {
+      "slot": 1,
+      "shade": 1,
+      "id": "VariableID:2:49"
+    },
+    {
+      "slot": 1,
+      "shade": 2,
+      "id": "VariableID:2:50"
+    },
+    {
+      "slot": 1,
+      "shade": 3,
+      "id": "VariableID:2:51"
+    },
+    {
+      "slot": 2,
+      "shade": 0,
+      "id": "VariableID:2:52"
+    },
+    {
+      "slot": 2,
+      "shade": 1,
+      "id": "VariableID:2:53"
+    },
+    {
+      "slot": 2,
+      "shade": 2,
+      "id": "VariableID:2:54"
+    },
+    {
+      "slot": 2,
+      "shade": 3,
+      "id": "VariableID:2:55"
+    },
+    {
+      "slot": 3,
+      "shade": 0,
+      "id": "VariableID:2:56"
+    },
+    {
+      "slot": 3,
+      "shade": 1,
+      "id": "VariableID:2:57"
+    },
+    {
+      "slot": 3,
+      "shade": 2,
+      "id": "VariableID:2:58"
+    },
+    {
+      "slot": 3,
+      "shade": 3,
+      "id": "VariableID:2:59"
+    },
+    {
+      "slot": 4,
+      "shade": 0,
+      "id": "VariableID:2:60"
+    },
+    {
+      "slot": 4,
+      "shade": 1,
+      "id": "VariableID:2:61"
+    },
+    {
+      "slot": 4,
+      "shade": 2,
+      "id": "VariableID:2:62"
+    },
+    {
+      "slot": 4,
+      "shade": 3,
+      "id": "VariableID:2:63"
+    },
+    {
+      "slot": 5,
+      "shade": 0,
+      "id": "VariableID:2:52"
+    },
+    {
+      "slot": 5,
+      "shade": 1,
+      "id": "VariableID:2:53"
+    },
+    {
+      "slot": 5,
+      "shade": 2,
+      "id": "VariableID:2:54"
+    },
+    {
+      "slot": 5,
+      "shade": 3,
+      "id": "VariableID:2:55"
+    }
+  ],
+  "version": 2,
+  "entryZoneId": "grounds",
+  "zones": [
+    {
+      "id": "grounds",
+      "name": "Festival grounds",
+      "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+      "scenePath": "project/scenes/portola_festival_grounds/scene.gbsres",
+      "mapNodeId": "9:521",
+      "width": 512,
+      "height": 512,
+      "actors": [
+        {
+          "id": "e60e5641-d1d3-5a72-aa27-4d173dbd1d64",
+          "name": "Gate host"
+        },
+        {
+          "id": "91d23449-637c-5140-95fc-92511f243e82",
+          "name": "Festival friend"
+        },
+        {
+          "id": "916dae9a-da9d-507c-a80d-269e6e99716e",
+          "name": "Disco raccoon"
+        },
+        {
+          "id": "69f676b3-574f-58ed-bf37-e133c3d55288",
+          "name": "Pier Stage set times"
+        },
+        {
+          "id": "bee80753-5514-5ed3-9df5-3e024a1b3f24",
+          "name": "Crane Stage set times"
+        },
+        {
+          "id": "ed693357-692e-503d-8020-f4f1366445df",
+          "name": "Food directory"
+        },
+        {
+          "id": "7a8cd1ca-f0f5-51be-8be5-8cf99cfa7888",
+          "name": "Merch table"
+        },
+        {
+          "id": "82a083a4-f339-5224-a7de-7647471515ad",
+          "name": "Style booth"
+        },
+        {
+          "id": "8f1d85b3-b0d0-5e89-a0d2-56e0d7943a80",
+          "name": "Water station"
+        },
+        {
+          "id": "263636b0-a232-506e-86e3-2bc8049aebb0",
+          "name": "DJ Tide"
+        },
+        {
+          "id": "323eeb5b-ca68-562f-9540-d4cdc24b4747",
+          "name": "DJ Gantry"
+        }
+      ],
+      "portals": [
+        {
+          "id": "grounds-despacio",
+          "pairId": "despacio-grounds",
+          "triggerId": "69a53be0-1e04-5abe-bcd9-af1f45628e6b",
+          "direction": "left"
+        },
+        {
+          "id": "grounds-warehouse",
+          "pairId": "warehouse-grounds",
+          "triggerId": "7cbc6c47-74ee-577f-8f99-56444ad44dc5",
+          "direction": "right"
+        },
+        {
+          "id": "grounds-ship",
+          "pairId": "ship-grounds",
+          "triggerId": "11356ea1-7c0a-5c5d-8fcc-030b3dee65ad",
+          "direction": "left"
+        },
+        {
+          "id": "grounds-warehouse-north",
+          "pairId": "warehouse-north-grounds",
+          "triggerId": "3c53d66b-085b-5b5a-9170-86eeeb7ad914",
+          "direction": "up"
+        },
+        {
+          "id": "grounds-ship-north",
+          "pairId": "ship-north-grounds",
+          "triggerId": "0d15bd24-602c-522d-b515-f4345a2c6b3a",
+          "direction": "up"
+        }
+      ],
+      "palettes": [
+        {
+          "id": "faa32395-c334-5e95-a878-7c6d4a570c8f",
+          "name": "Harbor Stone"
+        },
+        {
+          "id": "044cce72-c3bf-5591-8786-4bd48cfab982",
+          "name": "Sage and Slate"
+        },
+        {
+          "id": "ad0fcec5-4ac7-5a73-acb6-5f546f468bdb",
+          "name": "Bay Blue"
+        },
+        {
+          "id": "b66dd6e8-efe1-5fa7-82e8-cd8f38230010",
+          "name": "Portola Blue"
+        },
+        {
+          "id": "9276d6a0-cd1a-5a48-a17e-ab5367136f71",
+          "name": "Ship Coral"
+        },
+        {
+          "id": "59b52eaa-01e3-5eef-9d52-01c453567895",
+          "name": "Stage Lights"
+        }
+      ],
+      "lights": [
+        "pier",
+        "crane"
+      ]
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse interior",
+      "sceneId": "9d92f1a4-d082-5577-8146-0d3a93d37433",
+      "scenePath": "project/scenes/portola_warehouse_interior/scene.gbsres",
+      "mapNodeId": "9:1056",
+      "width": 320,
+      "height": 256,
+      "actors": [
+        {
+          "id": "3efb53e7-9a3a-508b-80c0-8023bd034dd1",
+          "name": "Warehouse set times"
+        },
+        {
+          "id": "a17fac27-93f3-5727-8f39-8ea63dcc6911",
+          "name": "Warehouse dancer"
+        },
+        {
+          "id": "3d0a796b-af84-5481-adc4-7d8e3544efc3",
+          "name": "DJ Rivet"
+        }
+      ],
+      "portals": [
+        {
+          "id": "warehouse-grounds",
+          "pairId": "grounds-warehouse",
+          "triggerId": "40b3c769-befd-5986-8ce6-b9c4f6bf7f28",
+          "direction": "left"
+        },
+        {
+          "id": "warehouse-north-grounds",
+          "pairId": "grounds-warehouse-north",
+          "triggerId": "d0a5b2e7-fba9-5b42-9d21-5474e398a050",
+          "direction": "down"
+        }
+      ],
+      "palettes": [
+        {
+          "id": "2325724e-eb20-5f11-ae8b-78a42990b075",
+          "name": "Harbor Stone"
+        },
+        {
+          "id": "ac5d5202-27d8-5437-8b93-86f26a6677f5",
+          "name": "Sage and Slate"
+        },
+        {
+          "id": "62009e98-c031-5f85-b256-622faaa6722c",
+          "name": "Bay Blue"
+        },
+        {
+          "id": "266e4593-5ca8-50f6-b306-44f789223ab6",
+          "name": "Portola Blue"
+        },
+        {
+          "id": "7e78f0e3-acb8-5e52-995f-e61fb358464d",
+          "name": "Ship Coral"
+        },
+        {
+          "id": "94722d3e-cbad-53a7-8624-1367ad145606",
+          "name": "Stage Lights"
+        }
+      ],
+      "lights": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Ship Tent interior",
+      "sceneId": "5c2fb22a-c0ec-5cee-862f-1962db76ca55",
+      "scenePath": "project/scenes/portola_ship_tent_interior/scene.gbsres",
+      "mapNodeId": "9:1368",
+      "width": 256,
+      "height": 288,
+      "actors": [
+        {
+          "id": "fbf7c2f3-dfe0-54ab-9408-c307a0382411",
+          "name": "Ship Tent set times"
+        },
+        {
+          "id": "64376900-a4b2-53ee-8d4f-a8fb41670a7d",
+          "name": "Ship dancer"
+        },
+        {
+          "id": "13de668e-0229-522b-83b3-28ae38d0b0de",
+          "name": "DJ Buoy"
+        }
+      ],
+      "portals": [
+        {
+          "id": "ship-grounds",
+          "pairId": "grounds-ship",
+          "triggerId": "dd03002a-2f60-54ab-9383-6c052c466a2d",
+          "direction": "right"
+        },
+        {
+          "id": "ship-north-grounds",
+          "pairId": "grounds-ship-north",
+          "triggerId": "dbc24525-9e32-55c5-9524-3825e3534466",
+          "direction": "down"
+        }
+      ],
+      "palettes": [
+        {
+          "id": "c18703e5-9041-5dbe-9ec8-4f8659682089",
+          "name": "Harbor Stone"
+        },
+        {
+          "id": "8bc35bee-67cc-5f04-974c-3d68b1a98c63",
+          "name": "Sage and Slate"
+        },
+        {
+          "id": "969b0faf-ddbf-5f7e-b66d-c1455cbf8cbb",
+          "name": "Bay Blue"
+        },
+        {
+          "id": "a321c0bc-e6b2-5a04-8366-c447879978f0",
+          "name": "Portola Blue"
+        },
+        {
+          "id": "bc4f7e6c-a19d-54b3-ab81-5ae3b66a0fd6",
+          "name": "Ship Coral"
+        },
+        {
+          "id": "c214fa0e-9feb-5c97-978d-49b44b9abcf4",
+          "name": "Stage Lights"
+        }
+      ],
+      "lights": [
+        "ship"
+      ]
+    },
+    {
+      "id": "despacio",
+      "name": "Despacio interior",
+      "sceneId": "c5483fee-8d62-53ee-b656-a9c2c25312bf",
+      "scenePath": "project/scenes/portola_despacio_interior/scene.gbsres",
+      "mapNodeId": "9:1649",
+      "width": 256,
+      "height": 256,
+      "actors": [
+        {
+          "id": "a524b469-c4dd-5c2b-b20c-0fb7e2f98808",
+          "name": "Despacio set times"
+        },
+        {
+          "id": "3a112d94-7a73-5722-ba2e-c51175775a7f",
+          "name": "Despacio dancer"
+        },
+        {
+          "id": "c4cd1f55-1d23-50b1-b9b9-270d1b700f7c",
+          "name": "DJ Orbit"
+        }
+      ],
+      "portals": [
+        {
+          "id": "despacio-grounds",
+          "pairId": "grounds-despacio",
+          "triggerId": "7d5d1b98-fc66-58be-ac32-51f4efd57f44",
+          "direction": "right"
+        }
+      ],
+      "palettes": [
+        {
+          "id": "8343cb0c-b5d6-57c0-b708-cab986b15ebe",
+          "name": "Harbor Stone"
+        },
+        {
+          "id": "d12be824-dade-5c52-8565-e1cb53811ec5",
+          "name": "Sage and Slate"
+        },
+        {
+          "id": "63a77eb0-1ee2-5c9c-8cd4-c4a86e23f074",
+          "name": "Bay Blue"
+        },
+        {
+          "id": "32b25546-8cc9-5943-8c63-e98f80be56f0",
+          "name": "Portola Blue"
+        },
+        {
+          "id": "5fba86f0-f1ec-5841-9e67-224d2201729b",
+          "name": "Ship Coral"
+        },
+        {
+          "id": "b2d40511-b3b1-546e-96d5-a2bd3fa56317",
+          "name": "Stage Lights"
+        }
+      ],
+      "lights": [
+        "despacio"
+      ]
+    }
+  ],
+  "artVersion": 5,
+  "launch": {
+    "startSceneId": "61502c47-6cb5-5120-a734-3e57aeec1879",
+    "startX": 9,
+    "startY": 12
+  },
+  "milestoneVersion": 2,
+  "avatarSelectionSceneIds": [
+    "7baeda13-8c38-5b83-ae3f-0f767480c791",
+    "96bc3023-b198-5c57-a36a-60a54d7bfaf2",
+    "30d7148f-16e3-5869-91ef-94fd3ca19ce3"
+  ],
+  "stageHosts": [
+    {
+      "id": "pier",
+      "zone": "grounds",
+      "name": "Pier Stage",
+      "host": "DJ Tide",
+      "x": 40,
+      "y": 12,
+      "style": "cap",
+      "light": [
+        39,
+        7,
+        1,
+        12
+      ],
+      "actorId": "263636b0-a232-506e-86e3-2bc8049aebb0",
+      "metVariable": "70",
+      "assetPath": "assets/sprites/dj_pier.png",
+      "runs": [
+        [
+          3,
+          1,
+          10,
+          2
+        ],
+        [
+          13,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          10,
+          2
+        ],
+        [
+          13,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          0
+        ],
+        [
+          9,
+          3,
+          3,
+          2
+        ],
+        [
+          12,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          10,
+          4,
+          1,
+          2
+        ],
+        [
+          11,
+          4,
+          1,
+          0
+        ],
+        [
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          7,
+          0
+        ],
+        [
+          12,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          7,
+          7,
+          1
+        ],
+        [
+          12,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          8,
+          7,
+          1
+        ],
+        [
+          3,
+          9,
+          2,
+          0
+        ],
+        [
+          5,
+          9,
+          7,
+          1
+        ],
+        [
+          12,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          2,
+          0
+        ],
+        [
+          5,
+          10,
+          7,
+          1
+        ],
+        [
+          12,
+          10,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          2,
+          0
+        ],
+        [
+          5,
+          11,
+          7,
+          1
+        ],
+        [
+          12,
+          11,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          14,
+          2
+        ],
+        [
+          1,
+          13,
+          2,
+          2
+        ],
+        [
+          3,
+          13,
+          3,
+          0
+        ],
+        [
+          6,
+          13,
+          1,
+          2
+        ],
+        [
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          8,
+          13,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          13,
+          2,
+          2
+        ],
+        [
+          1,
+          14,
+          2,
+          2
+        ],
+        [
+          3,
+          14,
+          3,
+          0
+        ],
+        [
+          6,
+          14,
+          4,
+          2
+        ],
+        [
+          10,
+          14,
+          3,
+          0
+        ],
+        [
+          13,
+          14,
+          2,
+          2
+        ],
+        [
+          1,
+          15,
+          14,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "crane",
+      "zone": "grounds",
+      "name": "Crane Stage",
+      "host": "DJ Gantry",
+      "x": 54,
+      "y": 40,
+      "style": "crop",
+      "light": [
+        56,
+        43,
+        5,
+        1
+      ],
+      "actorId": "323eeb5b-ca68-562f-9540-d4cdc24b4747",
+      "metVariable": "71",
+      "assetPath": "assets/sprites/dj_crane.png",
+      "runs": [
+        [
+          3,
+          1,
+          10,
+          2
+        ],
+        [
+          3,
+          2,
+          10,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          7,
+          0
+        ],
+        [
+          12,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          10,
+          4,
+          1,
+          2
+        ],
+        [
+          11,
+          4,
+          1,
+          0
+        ],
+        [
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          7,
+          0
+        ],
+        [
+          12,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          7,
+          7,
+          1
+        ],
+        [
+          12,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          8,
+          7,
+          1
+        ],
+        [
+          3,
+          9,
+          2,
+          0
+        ],
+        [
+          5,
+          9,
+          7,
+          1
+        ],
+        [
+          12,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          2,
+          0
+        ],
+        [
+          5,
+          10,
+          7,
+          1
+        ],
+        [
+          12,
+          10,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          2,
+          0
+        ],
+        [
+          5,
+          11,
+          7,
+          1
+        ],
+        [
+          12,
+          11,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          14,
+          2
+        ],
+        [
+          1,
+          13,
+          2,
+          2
+        ],
+        [
+          3,
+          13,
+          3,
+          0
+        ],
+        [
+          6,
+          13,
+          1,
+          2
+        ],
+        [
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          8,
+          13,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          13,
+          2,
+          2
+        ],
+        [
+          1,
+          14,
+          2,
+          2
+        ],
+        [
+          3,
+          14,
+          3,
+          0
+        ],
+        [
+          6,
+          14,
+          4,
+          2
+        ],
+        [
+          10,
+          14,
+          3,
+          0
+        ],
+        [
+          13,
+          14,
+          2,
+          2
+        ],
+        [
+          1,
+          15,
+          14,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "warehouse",
+      "zone": "warehouse",
+      "name": "Warehouse",
+      "host": "DJ Rivet",
+      "x": 8,
+      "y": 12,
+      "style": "bob",
+      "light": [
+        7,
+        6,
+        1,
+        18
+      ],
+      "actorId": "3d0a796b-af84-5481-adc4-7d8e3544efc3",
+      "metVariable": "72",
+      "assetPath": "assets/sprites/dj_warehouse.png",
+      "runs": [
+        [
+          3,
+          1,
+          10,
+          2
+        ],
+        [
+          3,
+          2,
+          11,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          7,
+          0
+        ],
+        [
+          12,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          10,
+          4,
+          1,
+          2
+        ],
+        [
+          11,
+          4,
+          1,
+          0
+        ],
+        [
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          7,
+          0
+        ],
+        [
+          12,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          3,
+          7,
+          2,
+          2
+        ],
+        [
+          5,
+          7,
+          7,
+          1
+        ],
+        [
+          12,
+          7,
+          2,
+          2
+        ],
+        [
+          5,
+          8,
+          7,
+          1
+        ],
+        [
+          3,
+          9,
+          2,
+          0
+        ],
+        [
+          5,
+          9,
+          7,
+          1
+        ],
+        [
+          12,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          2,
+          0
+        ],
+        [
+          5,
+          10,
+          7,
+          1
+        ],
+        [
+          12,
+          10,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          2,
+          0
+        ],
+        [
+          5,
+          11,
+          7,
+          1
+        ],
+        [
+          12,
+          11,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          14,
+          2
+        ],
+        [
+          1,
+          13,
+          2,
+          2
+        ],
+        [
+          3,
+          13,
+          3,
+          0
+        ],
+        [
+          6,
+          13,
+          1,
+          2
+        ],
+        [
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          8,
+          13,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          13,
+          2,
+          2
+        ],
+        [
+          1,
+          14,
+          2,
+          2
+        ],
+        [
+          3,
+          14,
+          3,
+          0
+        ],
+        [
+          6,
+          14,
+          4,
+          2
+        ],
+        [
+          10,
+          14,
+          3,
+          0
+        ],
+        [
+          13,
+          14,
+          2,
+          2
+        ],
+        [
+          1,
+          15,
+          14,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "ship",
+      "zone": "ship",
+      "name": "Ship Tent",
+      "host": "DJ Buoy",
+      "x": 18,
+      "y": 27,
+      "style": "cap",
+      "light": [
+        5,
+        29,
+        22,
+        1
+      ],
+      "actorId": "13de668e-0229-522b-83b3-28ae38d0b0de",
+      "metVariable": "73",
+      "assetPath": "assets/sprites/dj_ship.png",
+      "runs": [
+        [
+          3,
+          1,
+          10,
+          2
+        ],
+        [
+          13,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          10,
+          2
+        ],
+        [
+          13,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          0
+        ],
+        [
+          9,
+          3,
+          3,
+          2
+        ],
+        [
+          12,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          10,
+          4,
+          1,
+          2
+        ],
+        [
+          11,
+          4,
+          1,
+          0
+        ],
+        [
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          7,
+          0
+        ],
+        [
+          12,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          7,
+          7,
+          1
+        ],
+        [
+          12,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          8,
+          7,
+          1
+        ],
+        [
+          3,
+          9,
+          2,
+          0
+        ],
+        [
+          5,
+          9,
+          7,
+          1
+        ],
+        [
+          12,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          2,
+          0
+        ],
+        [
+          5,
+          10,
+          7,
+          1
+        ],
+        [
+          12,
+          10,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          2,
+          0
+        ],
+        [
+          5,
+          11,
+          7,
+          1
+        ],
+        [
+          12,
+          11,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          14,
+          2
+        ],
+        [
+          1,
+          13,
+          2,
+          2
+        ],
+        [
+          3,
+          13,
+          3,
+          0
+        ],
+        [
+          6,
+          13,
+          1,
+          2
+        ],
+        [
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          8,
+          13,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          13,
+          2,
+          2
+        ],
+        [
+          1,
+          14,
+          2,
+          2
+        ],
+        [
+          3,
+          14,
+          3,
+          0
+        ],
+        [
+          6,
+          14,
+          4,
+          2
+        ],
+        [
+          10,
+          14,
+          3,
+          0
+        ],
+        [
+          13,
+          14,
+          2,
+          2
+        ],
+        [
+          1,
+          15,
+          14,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "despacio",
+      "zone": "despacio",
+      "name": "Despacio",
+      "host": "DJ Orbit",
+      "x": 14,
+      "y": 8,
+      "style": "bob",
+      "light": [
+        12,
+        10,
+        6,
+        1
+      ],
+      "actorId": "c4cd1f55-1d23-50b1-b9b9-270d1b700f7c",
+      "metVariable": "74",
+      "assetPath": "assets/sprites/dj_despacio.png",
+      "runs": [
+        [
+          3,
+          1,
+          10,
+          2
+        ],
+        [
+          3,
+          2,
+          11,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          7,
+          0
+        ],
+        [
+          12,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          10,
+          4,
+          1,
+          2
+        ],
+        [
+          11,
+          4,
+          1,
+          0
+        ],
+        [
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          7,
+          0
+        ],
+        [
+          12,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          3,
+          7,
+          2,
+          2
+        ],
+        [
+          5,
+          7,
+          7,
+          1
+        ],
+        [
+          12,
+          7,
+          2,
+          2
+        ],
+        [
+          5,
+          8,
+          7,
+          1
+        ],
+        [
+          3,
+          9,
+          2,
+          0
+        ],
+        [
+          5,
+          9,
+          7,
+          1
+        ],
+        [
+          12,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          2,
+          0
+        ],
+        [
+          5,
+          10,
+          7,
+          1
+        ],
+        [
+          12,
+          10,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          2,
+          0
+        ],
+        [
+          5,
+          11,
+          7,
+          1
+        ],
+        [
+          12,
+          11,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          14,
+          2
+        ],
+        [
+          1,
+          13,
+          2,
+          2
+        ],
+        [
+          3,
+          13,
+          3,
+          0
+        ],
+        [
+          6,
+          13,
+          1,
+          2
+        ],
+        [
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          8,
+          13,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          13,
+          2,
+          2
+        ],
+        [
+          1,
+          14,
+          2,
+          2
+        ],
+        [
+          3,
+          14,
+          3,
+          0
+        ],
+        [
+          6,
+          14,
+          4,
+          2
+        ],
+        [
+          10,
+          14,
+          3,
+          0
+        ],
+        [
+          13,
+          14,
+          2,
+          2
+        ],
+        [
+          1,
+          15,
+          14,
+          2
+        ]
+      ]
+    }
+  ]
+}

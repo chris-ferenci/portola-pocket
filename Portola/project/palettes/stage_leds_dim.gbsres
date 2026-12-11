@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "5c9d5ab1-b795-559a-bbbd-16bc49518f8e",
+  "name": "Stage LEDs / dim",
+  "colors": [
+    "6C9AB5",
+    "224D79",
+    "16365D",
+    "0A1E53"
+  ],
+  "defaultName": "Stage LEDs / dim",
+  "defaultColors": [
+    "6C9AB5",
+    "224D79",
+    "16365D",
+    "0A1E53"
+  ]
+}

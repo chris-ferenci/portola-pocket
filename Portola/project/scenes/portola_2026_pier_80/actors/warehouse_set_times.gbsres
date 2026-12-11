@@ -1,0 +1,225 @@
+{
+  "_resourceType": "actor",
+  "id": "a04e1944-eefe-5df0-b8f7-97130126198d",
+  "_index": 0,
+  "symbol": "actor_warehouse_set_times",
+  "prefabId": "",
+  "name": "Warehouse set times",
+  "coordinateType": "tiles",
+  "x": 10,
+  "y": 15,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "9488719c-c812-41e6-8947-f8690d06a1de",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "10",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "8f9f6968-cab5-489d-adfd-109e4e60a857",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      }
+    },
+    {
+      "id": "2ef1d781-b964-4a34-bb70-bdde0e4a673f",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "fc042972-7859-4c61-a46c-fe4ff6c02731",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "WAREHOUSE\nSAT SEP 26\nAll times PDT."
+            }
+          },
+          {
+            "id": "b11d47f8-cb54-4cb6-8c0c-1654666e6b95",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Sama Alfred\n13:30-14:45"
+            }
+          },
+          {
+            "id": "da79c2a4-acd8-4070-bdd6-f4224b19fd74",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Ranger Trucco\nb2b Alisha\n14:45-15:45"
+            }
+          },
+          {
+            "id": "4e6b9a95-6e89-42a3-91fd-b689ca58141a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Chloe Caillet\n15:45-16:45"
+            }
+          },
+          {
+            "id": "a7d8647c-155c-42aa-8a3e-fd50ba417e43",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Groove Armada\n16:45-18:00"
+            }
+          },
+          {
+            "id": "6ae8c8ae-486e-48bf-9e54-adadd35b6fdf",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Max Styler\n18:00-19:15"
+            }
+          },
+          {
+            "id": "3fd721cc-b7b7-42d8-8892-4fbe308cbcbf",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Kettama\n19:15-20:30"
+            }
+          },
+          {
+            "id": "76979b4b-3383-4efd-96a3-40d0f386426a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Beltran b2b Ben\nSterling\n20:30-21:45"
+            }
+          },
+          {
+            "id": "789cd0cf-6705-4f8a-b4f6-148ec161a882",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Prospa\n21:45-23:00"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "c3e85784-e6e3-4256-84cc-0b2b525d8612",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "f874c062-e595-48ec-b4da-cabbc107bfe4",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "WAREHOUSE\nSUN SEP 27\nAll times PDT."
+            }
+          },
+          {
+            "id": "a640eb29-3288-4e61-910f-7f70f33a6739",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Dean Turnley\n13:30-14:30"
+            }
+          },
+          {
+            "id": "b687faaa-d8b2-49cb-afe1-a97cccbde07b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Silva Bumpa\n14:30-15:30"
+            }
+          },
+          {
+            "id": "eae9f897-a696-44f3-b663-872cab0c2eb6",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Brunello\n15:30-16:30"
+            }
+          },
+          {
+            "id": "34a215cc-3638-4369-bd3e-b5fc0fe673af",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "VTSS\n16:30-17:30"
+            }
+          },
+          {
+            "id": "1dcdcfb8-b43f-44b9-b04f-d5c5c11e7da6",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Marlon Hoffstadt\n17:30-18:45"
+            }
+          },
+          {
+            "id": "e522e578-e159-4f3c-bd16-cb718254be3b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Tiesto\n18:45-20:15"
+            }
+          },
+          {
+            "id": "13f1276f-8fb1-4858-bcab-c3cb9a01a0b0",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Overmono\n20:20-21:20"
+            }
+          },
+          {
+            "id": "e332870d-231e-46a5-8518-4a0c5fc0976a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Four Tet\n21:30-23:00"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

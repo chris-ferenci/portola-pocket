@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "faa32395-c334-5e95-a878-7c6d4a570c8f",
+  "name": "grounds / Harbor Stone",
+  "colors": [
+    "CED7D3",
+    "898F92",
+    "6C7275",
+    "273A39"
+  ],
+  "defaultName": "Festival grounds / Concrete",
+  "defaultColors": [
+    "F4EBCB",
+    "CCD0AE",
+    "6E8277",
+    "233C42"
+  ]
+}

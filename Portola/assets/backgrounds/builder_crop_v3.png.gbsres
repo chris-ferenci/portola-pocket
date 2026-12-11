@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f317a28f-0c55-53a6-ab1e-39eac56609e7",
+  "name": "Pocket builder / crop",
+  "symbol": "bg_pocket_builder_crop",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_crop_v3.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

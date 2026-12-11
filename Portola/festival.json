@@ -1,0 +1,33 @@
+{
+  "edition": 2026,
+  "name": "Portola",
+  "venue": "Pier 80, San Francisco",
+  "mapStatus": "Stylized gameplay layout; not an official navigation map",
+  "sources": {
+    "schedule": "https://www.portolamusicfestival.com/set-times/",
+    "food": "https://www.portolamusicfestival.com/plan/",
+    "saturday": "https://aegwebprod.blob.core.windows.net/content/portola/2026/2026-Portola-SetTimes-Saturday-v2.jpg",
+    "sunday": "https://aegwebprod.blob.core.windows.net/content/portola/2026/2026-Portola-SetTimes-Sunday.jpg"
+  },
+  "stages": [
+    {"name":"Warehouse","x":10,"y":15,"days":[
+      [["Sama Alfred","13:30-14:45"],["Ranger Trucco b2b Alisha","14:45-15:45"],["Chloe Caillet","15:45-16:45"],["Groove Armada","16:45-18:00"],["Max Styler","18:00-19:15"],["Kettama","19:15-20:30"],["Beltran b2b Ben Sterling","20:30-21:45"],["Prospa","21:45-23:00"]],
+      [["Dean Turnley","13:30-14:30"],["Silva Bumpa","14:30-15:30"],["Brunello","15:30-16:30"],["VTSS","16:30-17:30"],["Marlon Hoffstadt","17:30-18:45"],["Tiesto","18:45-20:15"],["Overmono","20:20-21:20"],["Four Tet","21:30-23:00"]]
+    ]},
+    {"name":"Crane Stage","x":35,"y":14,"days":[
+      [["Erika b2b SFCowboy","13:30-15:10"],["Tricky","15:30-16:30"],["nimino","16:50-17:50"],["DJ Shadow","18:10-19:10"],["Fatboy Slim","19:55-21:25"],["Soulwax","21:55-22:55"]],
+      [["Torren Foot","13:30-14:30"],["Azzecca","14:30-15:30"],["Adela","15:50-16:30"],["Zulan","16:45-17:35"],["underscores","17:50-18:40"],["NinaJirachi","19:00-19:50"],["HorsegiirL","20:10-21:00"],["Parcels","21:30-22:45"]]
+    ]},
+    {"name":"Ship Tent","x":9,"y":35,"days":[
+      [["Felly Fell","13:40-14:40"],["MGNA Crrrta","14:50-15:30"],["Six Sex","15:40-16:20"],["Mike D 5D","16:40-17:30"],["Jyoty","17:40-18:40"],["Bassvictim","18:50-19:40"],["Jigitz","19:50-20:40"],["Nate Sib","20:55-21:35"],["Melanie C DJ set","21:50-22:30"]],
+      [["Kaytree","13:40-14:55"],["Riria","14:55-16:10"],["EAR","16:20-17:00"],["Ben UFO","17:10-18:30"],["Daphni","18:30-19:50"],["Kelela","20:05-20:50"],["JT","21:00-21:30"],["Baby J","21:40-22:30"]]
+    ]},
+    {"name":"Pier Stage","x":35,"y":35,"days":[
+      [["Airwolf Paradise","13:30-14:30"],["Gelli Haha","14:40-15:30"],["Oskar Med K","15:40-16:30"],["Fcukers","16:40-17:30"],["Tove Lo","17:40-18:30"],["Robyn","19:10-20:10"],["Dog Blood","21:00-22:15"]],
+      [["Clearcast","13:30-14:20"],["Mind Enterprises","14:30-15:20"],["Channel Tres","15:30-16:20"],["SG Lewis live","16:30-17:25"],["Mochakk","17:35-18:35"],["Zara Larsson","19:05-20:05"],["Swedish House Mafia","20:45-22:00"]]
+    ]},
+    {"name":"Despacio","x":40,"y":25,"days":[[["Despacio","14:45-21:45"]],[["Despacio","15:30-22:30"]]]}
+  ],
+  "food": ["Senor Sisig", "Smish Smash", "Saigon Sandwich", "Humphry Slocombe", "Noodle Boys", "Sunrise Deli"],
+  "merch": {"status":"Demo catalog, not verified 2026 stock","items":["Festival tee", "Hoodie", "Poster", "Cap"]}
+}

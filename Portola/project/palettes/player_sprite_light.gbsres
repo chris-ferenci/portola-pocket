@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "f6472fbd-e1ab-5232-86ce-af2d42062ba9",
+  "name": "Player sprite / Light",
+  "colors": [
+    "FFD7B0",
+    "C58B68",
+    "C58B68",
+    "17243F"
+  ],
+  "defaultName": "Player sprite / Light",
+  "defaultColors": [
+    "FFD7B0",
+    "C58B68",
+    "C58B68",
+    "17243F"
+  ]
+}

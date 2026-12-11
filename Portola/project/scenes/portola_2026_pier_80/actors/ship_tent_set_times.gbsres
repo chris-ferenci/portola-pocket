@@ -1,0 +1,232 @@
+{
+  "_resourceType": "actor",
+  "id": "0e542c44-ddf2-531d-a517-f19385e411ba",
+  "_index": 2,
+  "symbol": "actor_ship_tent_set_times",
+  "prefabId": "",
+  "name": "Ship Tent set times",
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 35,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "8c1a4f65-946d-43e3-a6a2-5313eb9c72fe",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "12",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "9ea975ec-d95c-487d-8f18-cc84a484ddf2",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      }
+    },
+    {
+      "id": "62244100-2e44-485d-8c48-1e97d16b0e93",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "1c4cfc33-d963-43f7-b95d-adcaca962f1a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "SHIP TENT\nSAT SEP 26\nAll times PDT."
+            }
+          },
+          {
+            "id": "c1cbbb8f-0d7a-473a-90fb-cc29fa58cffe",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Felly Fell\n13:40-14:40"
+            }
+          },
+          {
+            "id": "306dc00a-6aa3-4f8a-bb78-d43ef5c7e406",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "MGNA Crrrta\n14:50-15:30"
+            }
+          },
+          {
+            "id": "7f2da900-8d7e-4ee8-9dea-ad601a352e1d",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Six Sex\n15:40-16:20"
+            }
+          },
+          {
+            "id": "caf3452a-d317-4364-b80e-d8f759a37cf5",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Mike D 5D\n16:40-17:30"
+            }
+          },
+          {
+            "id": "ccf0c460-d6c1-4ae4-bbf6-5a324e224df3",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Jyoty\n17:40-18:40"
+            }
+          },
+          {
+            "id": "702d6c58-7703-4166-858d-04ee819144de",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Bassvictim\n18:50-19:40"
+            }
+          },
+          {
+            "id": "008f0018-9c76-46a4-b701-689cc9942a64",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Jigitz\n19:50-20:40"
+            }
+          },
+          {
+            "id": "cc0ba69a-de8e-4e9a-87ab-a4fb52813a65",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Nate Sib\n20:55-21:35"
+            }
+          },
+          {
+            "id": "93a643b6-8838-45af-8da3-ac617c763882",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Melanie C DJ set\n21:50-22:30"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "bedd7908-8097-48ee-9d49-8aeeb5db56ec",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "4c892d2f-e506-4601-b7e7-97fd5502f03d",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "SHIP TENT\nSUN SEP 27\nAll times PDT."
+            }
+          },
+          {
+            "id": "d279ddbd-9c04-4e07-ae33-e493d5d1c01e",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Kaytree\n13:40-14:55"
+            }
+          },
+          {
+            "id": "3ee5e303-f47d-4841-92d4-82a7a628b164",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Riria\n14:55-16:10"
+            }
+          },
+          {
+            "id": "9bf3c262-aa89-4387-bda4-c683e7f5ddd1",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "EAR\n16:20-17:00"
+            }
+          },
+          {
+            "id": "204da623-8468-43b5-b6c3-ecd023920646",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Ben UFO\n17:10-18:30"
+            }
+          },
+          {
+            "id": "b032ad97-04ef-4285-b76b-bced95f49e8f",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Daphni\n18:30-19:50"
+            }
+          },
+          {
+            "id": "5f21db78-2441-4a04-a607-c2cd108aca32",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Kelela\n20:05-20:50"
+            }
+          },
+          {
+            "id": "bb7b4353-9083-415f-8644-c22f6267571e",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "JT\n21:00-21:30"
+            }
+          },
+          {
+            "id": "928f4737-a1b1-4183-9166-8273fc31b201",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Baby J\n21:40-22:30"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

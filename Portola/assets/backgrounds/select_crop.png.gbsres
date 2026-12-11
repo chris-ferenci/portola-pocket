@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "16565a85-5bb1-52c7-905c-e6ddec705470",
+  "name": "Portola / select_crop",
+  "symbol": "bg_portola_select_crop",
+  "tileColors": "0250+006+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+007e+",
+  "filename": "select_crop.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

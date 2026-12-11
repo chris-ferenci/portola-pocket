@@ -1,0 +1,89 @@
+{
+  "_resourceType": "actor",
+  "id": "f7fbe996-effc-5598-9615-8a7314189364",
+  "_index": 5,
+  "symbol": "actor_food_directory",
+  "prefabId": "",
+  "name": "Food directory",
+  "coordinateType": "tiles",
+  "x": 6,
+  "y": 22,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "d72a53ac-faef-40fe-9286-8b9eeb98ebeb",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "FOOD DIRECTORY\n2026 vendor\npicks",
+          "Browse the list."
+        ]
+      }
+    },
+    {
+      "id": "d26e16bb-ca46-47cc-bb28-44e6faee25d8",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Senor Sisig"
+      }
+    },
+    {
+      "id": "5603837c-67a0-450d-92e2-8ef431d25c05",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Smish Smash"
+      }
+    },
+    {
+      "id": "bb530be0-e4cc-4d64-89d7-549892d666ed",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Saigon Sandwich"
+      }
+    },
+    {
+      "id": "88d9d721-9dfa-4339-935a-2c21493cfc5d",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Humphry Slocombe"
+      }
+    },
+    {
+      "id": "74865a5d-8f12-4628-8d53-8f0251c61e41",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Noodle Boys"
+      }
+    },
+    {
+      "id": "71982891-1b89-4d9a-ab06-09eaa0fe9407",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Sunrise Deli"
+      }
+    },
+    {
+      "id": "771e6a65-8237-4f23-8408-e5e9d4c05e21",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Vendor selection\nfrom official\n2026 food guide."
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -1,0 +1,127 @@
+{
+  "_resourceType": "actor",
+  "id": "358337c9-a36e-565d-945f-a9c036e8d7aa",
+  "_index": 4,
+  "symbol": "actor_despacio_set_times",
+  "prefabId": "",
+  "name": "Despacio set times",
+  "coordinateType": "tiles",
+  "x": 40,
+  "y": 25,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "9ba7af15-fbb9-42b9-85aa-1623b6b9eec8",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "14",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "d38f77ac-fca7-454c-8c4c-f031d5857773",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      }
+    },
+    {
+      "id": "9e528fb4-1161-460c-9985-610aa2b28fae",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "ba6a626e-0775-4d20-b6f8-98a1f89e1175",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "DESPACIO\nSAT SEP 26\nAll times PDT."
+            }
+          },
+          {
+            "id": "cfeb8d9b-c62c-482d-bdeb-ca3422a3c568",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Despacio\n14:45-21:45"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "087bb718-6b80-458c-88c5-87ba93a01f50",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "feb7c973-f35f-4d8a-ac28-8c3a25ec9d2d",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "DESPACIO\nSUN SEP 27\nAll times PDT."
+            }
+          },
+          {
+            "id": "083e86eb-c7e4-4069-b1aa-fba623c991fc",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Despacio\n15:30-22:30"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

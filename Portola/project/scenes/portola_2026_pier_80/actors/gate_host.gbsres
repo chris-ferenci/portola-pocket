@@ -1,0 +1,47 @@
+{
+  "_resourceType": "actor",
+  "id": "c28ed808-8a81-59b4-be09-ffd61c19438e",
+  "_index": 9,
+  "symbol": "actor_gate_host",
+  "prefabId": "",
+  "name": "Gate host",
+  "coordinateType": "tiles",
+  "x": 25,
+  "y": 42,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "5bb1aeb4-23d5-4e90-ac60-36e13ada8fbc",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Welcome to\nPortola Pocket!\nEnter: field",
+          "guide"
+        ]
+      }
+    },
+    {
+      "id": "ad7404ed-a46d-4534-a8ef-9e8eaa8ddd50",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Try all 5 stage\nboards. There is\na disco secret."
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

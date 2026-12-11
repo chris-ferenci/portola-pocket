@@ -1,0 +1,901 @@
+{
+  "_resourceType": "actor",
+  "id": "bee80753-5514-5ed3-9df5-3e024a1b3f24",
+  "_index": 4,
+  "symbol": "actor_crane_stage_set_times",
+  "prefabId": "",
+  "name": "Crane Stage set times",
+  "coordinateType": "tiles",
+  "x": 56,
+  "y": 40,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {
+        "__portolaProgress": true
+      },
+      "id": "7bddf009-ab63-530c-a6a2-edde043cec63"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "11"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "11",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "b6b2b21f-4d56-5339-b374-223286e40329"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "102"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__portolaProgress": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "102",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__portolaProgress": true
+                  },
+                  "id": "3e79e964-2ec9-5af0-8f37-3bcb7f1e0602"
+                },
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "90",
+                    "operation": "add",
+                    "other": "val",
+                    "value": 10,
+                    "clamp": true,
+                    "__portolaProgress": true
+                  },
+                  "id": "293c0358-8215-5252-a02c-63e1772b81c9"
+                }
+              ],
+              "false": []
+            },
+            "id": "bed836e4-a914-52f7-9c09-e43fe7aa8c0b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "tone",
+                    "frequency": 880,
+                    "duration": 0.08,
+                    "wait": true,
+                    "priority": "medium"
+                  },
+                  "id": "99da0fa6-2e1a-5ce0-a09c-375c8fa09793"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "tone",
+                    "frequency": 1175,
+                    "duration": 0.1,
+                    "wait": true,
+                    "priority": "medium"
+                  },
+                  "id": "a8381aea-7e5d-5483-8b9a-7f9b684287c4"
+                }
+              ],
+              "false": []
+            },
+            "id": "8ba1f43c-dc45-5076-a2a7-804e80120913"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "STAGE STAMP\nCrane Stage\nPassport stamped"
+            },
+            "id": "83bd4bac-f4aa-5de2-90bb-922ead59d5dd"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "51"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "51",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "7101ac1f-4d93-5a4f-95b2-803c9d8f3239"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "55"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 0
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "tone",
+                          "frequency": 880,
+                          "duration": 0.08,
+                          "wait": true,
+                          "priority": "medium"
+                        },
+                        "id": "0d5535a0-0924-5290-9fe9-9457e4e14e47"
+                      },
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "tone",
+                          "frequency": 1175,
+                          "duration": 0.1,
+                          "wait": true,
+                          "priority": "medium"
+                        },
+                        "id": "a96e5dc4-79e0-5525-bc8a-0d8b064ef232"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "8a2bf39f-1576-5ac6-b545-b5426c0feb86"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "FIRST STAGE\nMemory collected"
+                  },
+                  "id": "ca54bbe2-38ff-5925-9730-dc3c645e0552"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "50"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "51"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 1
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "52"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 1
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "53"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      }
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "53",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 1
+                                            }
+                                          },
+                                          "id": "45ac92c5-625f-535d-844a-535212b9e77f"
+                                        },
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "112"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            },
+                                            "__portolaProgress": true
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "112",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 1
+                                                  },
+                                                  "__portolaProgress": true
+                                                },
+                                                "id": "c9d98e0d-464e-5fe7-86e1-803fed6c0f07"
+                                              },
+                                              {
+                                                "command": "EVENT_VARIABLE_MATH",
+                                                "args": {
+                                                  "vectorX": "90",
+                                                  "operation": "add",
+                                                  "other": "val",
+                                                  "value": 20,
+                                                  "clamp": true,
+                                                  "__portolaProgress": true
+                                                },
+                                                "id": "b72e9ee3-ece6-5d69-9ce4-3dc13dc76e45"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "20ad818f-dd38-58a7-a1ee-add73cc68c78"
+                                        },
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "55"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 0
+                                              }
+                                            }
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "tone",
+                                                  "frequency": 880,
+                                                  "duration": 0.08,
+                                                  "wait": true,
+                                                  "priority": "medium"
+                                                },
+                                                "id": "91a1b414-4013-5ed7-9299-d7961e15b3ef"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "tone",
+                                                  "frequency": 1175,
+                                                  "duration": 0.1,
+                                                  "wait": true,
+                                                  "priority": "medium"
+                                                },
+                                                "id": "835aa772-ffb6-5477-a10d-54d6fde7930a"
+                                              }
+                                            ],
+                                            "false": []
+                                          },
+                                          "id": "365ae68e-d33a-588b-9970-4c6fbf353696"
+                                        },
+                                        {
+                                          "command": "EVENT_TEXT",
+                                          "args": {
+                                            "text": "EXPLORER BADGE!\nYour first three\nmemories earned."
+                                          },
+                                          "id": "4adcd986-fa8c-5187-9033-288916ec2d8a"
+                                        },
+                                        {
+                                          "command": "EVENT_TEXT",
+                                          "args": {
+                                            "text": [
+                                              "Keep exploring.\nFive stage\nstamps",
+                                              "and secrets\nwait!"
+                                            ]
+                                          },
+                                          "id": "d71e7390-f23d-5d62-8750-f308e119cef4"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "8f4e6d2e-3252-556d-9201-17c63450fbe7"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "f9ff1348-0186-5ff7-ac4f-582e75b173bc"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "2c9d8aea-0596-5d08-90dd-876f840c3bb4"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "6777cbd4-bcba-57a4-8aac-67f5184977cc"
+                }
+              ],
+              "false": []
+            },
+            "id": "e97902b4-9025-5816-8d0a-f34bc0958de9"
+          }
+        ],
+        "false": []
+      },
+      "id": "16f06dc0-874b-587a-95b9-0d5ba97a7e8e"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      },
+      "id": "19a004f9-0256-500d-8b4e-8586e997ec91"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "CRANE STAGE\nSAT SEP 26\nAll times PDT."
+            },
+            "id": "b3fe1340-9884-5d36-a4de-d2d3f4b09627"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Erika b2b\nSFCowboy\n13:30-15:10"
+            },
+            "id": "389cfe15-9a97-5ce3-a478-6d8c2e562659"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Tricky\n15:30-16:30"
+            },
+            "id": "2e102502-7b91-5425-b0ed-1e4f98bf43cd"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "nimino\n16:50-17:50"
+            },
+            "id": "c97b5494-1157-535c-bb2a-e6f3510532aa"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "DJ Shadow\n18:10-19:10"
+            },
+            "id": "5d75a6a4-30ff-58bf-8909-71d4b6d6bd1e"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Fatboy Slim\n19:55-21:25"
+            },
+            "id": "11e8203d-a05a-5394-bb9b-6fa029e047e0"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Soulwax\n21:55-22:55"
+            },
+            "id": "8e0f5984-0bc1-5ac0-b0f6-16994a0913d2"
+          }
+        ],
+        "false": []
+      },
+      "id": "d0cad1e9-4cfe-5cb5-9079-f8b5e7060a90"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "CRANE STAGE\nSUN SEP 27\nAll times PDT."
+            },
+            "id": "b52ba0e9-5fde-5bd1-b8a8-400411b36727"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Torren Foot\n13:30-14:30"
+            },
+            "id": "def85543-e51e-5c69-a86e-304c7cd8fbdb"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Azzecca\n14:30-15:30"
+            },
+            "id": "4674c719-5ecb-575d-afe2-d7d166ccf70e"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Adela\n15:50-16:30"
+            },
+            "id": "e623f59e-f8dc-5c21-adcf-aeb8a285eb1c"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Zulan\n16:45-17:35"
+            },
+            "id": "6db89cf0-aea0-558e-ac03-3e0906086e13"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "underscores\n17:50-18:40"
+            },
+            "id": "7fe0c5df-eaae-5675-bfb1-2199a5490c87"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "NinaJirachi\n19:00-19:50"
+            },
+            "id": "d15ac730-364c-5f17-a3f5-bb871ecd9c4c"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "HorsegiirL\n20:10-21:00"
+            },
+            "id": "c4056bc2-3aba-5f28-99a2-447f9e007690"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Parcels\n21:30-22:45"
+            },
+            "id": "39109e53-f6ff-5744-b932-535b7d1b88d2"
+          }
+        ],
+        "false": []
+      },
+      "id": "728e5cf2-3aae-54bd-b5dd-25d91840bc60"
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 16,
+        "__portolaProgress": true
+      },
+      "id": "3e47bc1b-630b-53f8-88a0-f33f63617f16"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "STAMPS",
+        "x": 1,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "1fbbbcde-a709-5f3e-aadc-ca8889b94ea7"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "RACCOON",
+        "x": 11,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "dd4e015c-f8d9-5ad4-8404-c0db6e46002d"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$0090$ RB",
+        "x": 11,
+        "y": 1,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "375c00b3-7812-5fe8-8145-a6d9ddb2f1a5"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "P",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "da2b0589-edd8-51c4-86fc-41d0426fc8ff"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "1177b52d-455d-5c82-8985-1c2611c73aae"
+          }
+        ]
+      },
+      "id": "2acd10fd-a6f4-5ee9-8fde-779a261c75e5"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "W",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "5acf4f4c-a328-5401-a328-014b03b36fe6"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "d812a5d8-a8d2-5bfe-b607-68d303fe5cd7"
+          }
+        ]
+      },
+      "id": "c4d1be7d-879e-5550-b4e0-3379d561cd88"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "12"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "S",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "eaca06f2-34c5-560d-9140-b01004a7cfa2"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "3e89351d-7e5a-58f6-9566-72d8adb90bc7"
+          }
+        ]
+      },
+      "id": "049c1d1a-0d0d-50c8-a7d6-e02c1d95f248"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "11"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "C",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "72d73537-6eb4-53cb-8f1f-4354447f0efe"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "1c25df35-9257-5cdc-b912-f35f4b53bc98"
+          }
+        ]
+      },
+      "id": "2ef7b3c0-5021-5814-918c-8cc88a403a33"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "14"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "D",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "a50ec821-46be-59fe-bb7f-4781205dfc57"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "b34920f7-e9af-5c77-8689-81c7de663087"
+          }
+        ]
+      },
+      "id": "e64ed468-0994-54cf-84f1-c5d1cddad170"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

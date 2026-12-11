@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "9eb0bf60-492a-55f9-8b45-e6f36bfa0d81",
+  "name": "Builder / bob",
+  "symbol": "bg_builder_bob",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_bob_v2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

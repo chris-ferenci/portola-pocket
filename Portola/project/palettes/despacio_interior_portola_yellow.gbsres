@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "d12be824-dade-5c52-8565-e1cb53811ec5",
+  "name": "despacio / Sage and Slate",
+  "colors": [
+    "BDD3C9",
+    "779C8D",
+    "526A70",
+    "1D3534"
+  ],
+  "defaultName": "Despacio interior / Portola Yellow",
+  "defaultColors": [
+    "FFF3B0",
+    "F7CE55",
+    "AB7E37",
+    "263A40"
+  ]
+}

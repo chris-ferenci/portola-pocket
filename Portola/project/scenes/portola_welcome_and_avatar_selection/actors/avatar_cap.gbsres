@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "f451a73b-f084-5c4d-8a86-0f76ee042934",
+  "_index": 0,
+  "symbol": "actor_avatar_cap",
+  "prefabId": "",
+  "name": "Avatar / Cap",
+  "coordinateType": "tiles",
+  "x": 3,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "0e535707-ba90-538b-a6b4-98afb740d96d"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

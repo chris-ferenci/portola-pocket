@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "bdbb35f4-beb0-5e8a-9068-3524c8426b09",
+  "_index": 8,
+  "symbol": "actor_water_station",
+  "prefabId": "",
+  "name": "Water station",
+  "coordinateType": "tiles",
+  "x": 32,
+  "y": 44,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "b2dd0398-d7e0-4132-8dca-bc28d05e6914",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "WATER STATION\nTake a breather.\nRefill and roam."
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

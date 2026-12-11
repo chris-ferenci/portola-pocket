@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "781d0941-0b4d-5b43-a39a-20d091f0e728",
+  "name": "Battle digits and meters",
+  "symbol": "tileset_battle_digits",
+  "filename": "battle_digits.png",
+  "width": 15,
+  "height": 1,
+  "imageWidth": 120,
+  "imageHeight": 8
+}

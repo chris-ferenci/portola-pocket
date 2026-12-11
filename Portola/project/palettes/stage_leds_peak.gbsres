@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "b91ccde7-0b01-57ab-9c2e-6b7fb8562db9",
+  "name": "Stage LEDs / peak",
+  "colors": [
+    "D8F8FF",
+    "68DFFF",
+    "2379DC",
+    "0A1E53"
+  ],
+  "defaultName": "Stage LEDs / peak",
+  "defaultColors": [
+    "D8F8FF",
+    "68DFFF",
+    "2379DC",
+    "0A1E53"
+  ]
+}

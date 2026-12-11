@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "44b8258f-4efa-56eb-8ddf-981ac83b57ba",
+  "name": "Pocket builder / bob",
+  "symbol": "bg_pocket_builder_bob",
+  "tileColors": "0057+016+00e+016+00e+016+00e+016+00e+026+00e+026+00e+026+00e+026+007f+",
+  "filename": "builder_bob_v3.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

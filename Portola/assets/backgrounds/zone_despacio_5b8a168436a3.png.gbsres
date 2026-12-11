@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "daa63269-33bd-561c-9eec-18722ff2c7c8",
+  "name": "Portola / despacio / 5b8a168436a3",
+  "symbol": "bg_portola_despacio_5b8a168436a3",
+  "tileColors": "0021+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+021e+002+01!021d+002+01!021d+002+021e+002+021e+002+021e+002+021e+0021+",
+  "filename": "zone_despacio_5b8a168436a3.png",
+  "width": 32,
+  "height": 32,
+  "imageWidth": 256,
+  "imageHeight": 256,
+  "autoColor": false
+}

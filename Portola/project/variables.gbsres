@@ -1,0 +1,296 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Avatar choice",
+      "symbol": "var_portola_0"
+    },
+    {
+      "id": "1",
+      "name": "Menu choice",
+      "symbol": "var_portola_1"
+    },
+    {
+      "id": "40",
+      "name": "Disco badge",
+      "symbol": "var_portola_40"
+    },
+    {
+      "id": "10",
+      "name": "Warehouse visited",
+      "symbol": "var_portola_10"
+    },
+    {
+      "id": "11",
+      "name": "Crane Stage visited",
+      "symbol": "var_portola_11"
+    },
+    {
+      "id": "12",
+      "name": "Ship Tent visited",
+      "symbol": "var_portola_12"
+    },
+    {
+      "id": "13",
+      "name": "Pier Stage visited",
+      "symbol": "var_portola_13"
+    },
+    {
+      "id": "14",
+      "name": "Despacio visited",
+      "symbol": "var_portola_14"
+    },
+    {
+      "id": "50",
+      "name": "Festival wristband",
+      "symbol": "var_portola_50"
+    },
+    {
+      "id": "51",
+      "name": "First stage discovered",
+      "symbol": "var_portola_51"
+    },
+    {
+      "id": "52",
+      "name": "Food discovered",
+      "symbol": "var_portola_52"
+    },
+    {
+      "id": "53",
+      "name": "Explorer badge",
+      "symbol": "var_portola_53"
+    },
+    {
+      "id": "54",
+      "name": "Music off",
+      "symbol": "var_portola_54"
+    },
+    {
+      "id": "55",
+      "name": "Effects off",
+      "symbol": "var_portola_55"
+    },
+    {
+      "id": "56",
+      "name": "Welcome menu choice",
+      "symbol": "var_portola_56"
+    },
+    {
+      "id": "57",
+      "name": "First visit introduction",
+      "symbol": "var_portola_57"
+    },
+    {
+      "id": "59",
+      "name": "Field menu choice",
+      "symbol": "var_portola_59"
+    },
+    {
+      "id": "60",
+      "name": "Stage lights off",
+      "symbol": "var_portola_60"
+    },
+    {
+      "id": "61",
+      "name": "Settings choice",
+      "symbol": "var_portola_61"
+    },
+    {
+      "id": "62",
+      "name": "DJ choice",
+      "symbol": "var_portola_62"
+    },
+    {
+      "id": "63",
+      "name": "Light phase",
+      "symbol": "var_portola_63"
+    },
+    {
+      "id": "75",
+      "name": "Meet the DJs badge",
+      "symbol": "var_portola_75"
+    },
+    {
+      "id": "70",
+      "name": "Met DJ Tide",
+      "symbol": "var_portola_70"
+    },
+    {
+      "id": "71",
+      "name": "Met DJ Gantry",
+      "symbol": "var_portola_71"
+    },
+    {
+      "id": "72",
+      "name": "Met DJ Rivet",
+      "symbol": "var_portola_72"
+    },
+    {
+      "id": "73",
+      "name": "Met DJ Buoy",
+      "symbol": "var_portola_73"
+    },
+    {
+      "id": "74",
+      "name": "Met DJ Orbit",
+      "symbol": "var_portola_74"
+    },
+    {
+      "id": "80",
+      "name": "Avatar skin tone",
+      "symbol": "var_portola_80"
+    },
+    {
+      "id": "81",
+      "name": "Avatar outfit",
+      "symbol": "var_portola_81"
+    },
+    {
+      "id": "82",
+      "name": "Builder selected row",
+      "symbol": "var_portola_82"
+    },
+    {
+      "id": "90",
+      "name": "Raccoon Bucks",
+      "symbol": "var_portola_90"
+    },
+    {
+      "id": "100",
+      "name": "Raccoon Bucks receipt 100",
+      "symbol": "var_portola_100"
+    },
+    {
+      "id": "101",
+      "name": "Raccoon Bucks receipt 101",
+      "symbol": "var_portola_101"
+    },
+    {
+      "id": "102",
+      "name": "Raccoon Bucks receipt 102",
+      "symbol": "var_portola_102"
+    },
+    {
+      "id": "103",
+      "name": "Raccoon Bucks receipt 103",
+      "symbol": "var_portola_103"
+    },
+    {
+      "id": "104",
+      "name": "Raccoon Bucks receipt 104",
+      "symbol": "var_portola_104"
+    },
+    {
+      "id": "105",
+      "name": "Raccoon Bucks receipt 105",
+      "symbol": "var_portola_105"
+    },
+    {
+      "id": "106",
+      "name": "Raccoon Bucks receipt 106",
+      "symbol": "var_portola_106"
+    },
+    {
+      "id": "107",
+      "name": "Raccoon Bucks receipt 107",
+      "symbol": "var_portola_107"
+    },
+    {
+      "id": "108",
+      "name": "Raccoon Bucks receipt 108",
+      "symbol": "var_portola_108"
+    },
+    {
+      "id": "109",
+      "name": "Raccoon Bucks receipt 109",
+      "symbol": "var_portola_109"
+    },
+    {
+      "id": "110",
+      "name": "Raccoon Bucks receipt 110",
+      "symbol": "var_portola_110"
+    },
+    {
+      "id": "111",
+      "name": "Raccoon Bucks receipt 111",
+      "symbol": "var_portola_111"
+    },
+    {
+      "id": "112",
+      "name": "Raccoon Bucks receipt 112",
+      "symbol": "var_portola_112"
+    },
+    {
+      "id": "113",
+      "name": "Raccoon Bucks receipt 113",
+      "symbol": "var_portola_113"
+    },
+    {
+      "id": "114",
+      "name": "Raccoon Bucks receipt 114",
+      "symbol": "var_portola_114"
+    },
+    {
+      "id": "115",
+      "name": "Bucks receipt / dance champion",
+      "symbol": "var_portola_115"
+    },
+    {
+      "id": "120",
+      "name": "Battle / your vibe",
+      "symbol": "var_portola_120"
+    },
+    {
+      "id": "121",
+      "name": "Battle / Orbit vibe",
+      "symbol": "var_portola_121"
+    },
+    {
+      "id": "122",
+      "name": "Battle / focus",
+      "symbol": "var_portola_122"
+    },
+    {
+      "id": "123",
+      "name": "Battle / Orbit cue",
+      "symbol": "var_portola_123"
+    },
+    {
+      "id": "124",
+      "name": "Battle / move",
+      "symbol": "var_portola_124"
+    },
+    {
+      "id": "125",
+      "name": "Battle / round",
+      "symbol": "var_portola_125"
+    },
+    {
+      "id": "126",
+      "name": "Despacio Dance Champion",
+      "symbol": "var_portola_126"
+    },
+    {
+      "id": "130",
+      "name": "Battle / return x",
+      "symbol": "var_portola_130"
+    },
+    {
+      "id": "131",
+      "name": "Battle / return y",
+      "symbol": "var_portola_131"
+    },
+    {
+      "id": "127",
+      "name": "Despacio encounter spent this visit",
+      "symbol": "var_portola_127"
+    },
+    {
+      "id": "128",
+      "name": "Battle / walk-in encounter",
+      "symbol": "var_portola_128"
+    }
+  ],
+  "constants": []
+}

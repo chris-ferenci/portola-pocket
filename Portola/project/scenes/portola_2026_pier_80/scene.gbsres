@@ -1,0 +1,859 @@
+{
+  "_resourceType": "scene",
+  "id": "cfe0309a-920b-5405-ac40-ff448a7132ca",
+  "_index": 1,
+  "type": "TOPDOWN",
+  "name": "Portola 2026 - Pier 80",
+  "symbol": "scene_portola_2026_pier_80",
+  "x": 0,
+  "y": 0,
+  "width": 48,
+  "height": 48,
+  "backgroundId": "94461f59-fd93-5d37-91f3-ce14340afc0b",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "10193b63-f400-57f2-9bb0-0e753450ab90",
+    "f7332088-7716-557d-a4da-22178747e09b",
+    "62d5c69f-7d9a-5a4f-8264-c061e3cc3308",
+    "9d6eb408-414d-5e60-9120-1010db49189c",
+    "5ee012b6-abe6-5837-bc51-2f9c3622dda2"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "33841731-0180-4ae7-9e0a-7cab854ab6fd",
+      "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
+      "args": {
+        "speedIn": 0,
+        "speedOut": 0,
+        "speed": 0,
+        "allowFastForward": true
+      }
+    },
+    {
+      "id": "f4d09cce-aee6-4c94-9fed-f27e4663388c",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "start"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "46ba2e97-2d48-4fc7-be97-fa4f095f1a1e",
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "1",
+              "items": 6,
+              "layout": "menu",
+              "cancelOnB": true,
+              "cancelOnLastOption": false,
+              "option1": "Field guide",
+              "option2": "Change look",
+              "option3": "Save progress",
+              "option4": "Load progress",
+              "option5": "Passport",
+              "option6": "Close"
+            }
+          },
+          {
+            "id": "046a969b-81f4-45c7-a4da-352afe183ee1",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "9f544c9b-936e-4b8f-90ac-0735d28c712c",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "POCKET GUIDE\nArrow keys: walk\nZ: read signs"
+                  }
+                },
+                {
+                  "id": "a88631e5-eb1d-4871-88bd-f8d05349aa6e",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "Enter: this menu\nP: new look\nX: close menu"
+                  }
+                },
+                {
+                  "id": "3a86ad68-4b76-4098-88f9-80ed0778047a",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Yellow path:\nFollow it north.\n5 stages to",
+                      "find!"
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "0d931b11-3690-4829-b006-4f8dbc479c7e",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "bed090c4-6098-46f2-8a35-283c44ffb079",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "YOUR AVATAR\nChoose a look.\nChange it later."
+                  }
+                },
+                {
+                  "id": "26235aaa-fa01-4ad8-bf35-f124c7b0027c",
+                  "command": "EVENT_MENU",
+                  "args": {
+                    "variable": "0",
+                    "items": 3,
+                    "layout": "menu",
+                    "cancelOnB": false,
+                    "cancelOnLastOption": false,
+                    "option1": "Cap",
+                    "option2": "Cropped hair",
+                    "option3": "Bob"
+                  }
+                },
+                {
+                  "id": "274a4fa1-d42c-421a-9b3c-ef6c4ed82bca",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "0"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "11ec8be7-557d-4527-b041-dd0930eb3813",
+                        "command": "EVENT_ACTOR_SET_SPRITE",
+                        "args": {
+                          "actorId": "player",
+                          "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971"
+                        }
+                      }
+                    ],
+                    "false": []
+                  }
+                },
+                {
+                  "id": "e093dbf4-0853-4d4d-9b2d-3736c9179d43",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "0"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "ae066c5a-4261-4536-940a-c0865d1522ea",
+                        "command": "EVENT_ACTOR_SET_SPRITE",
+                        "args": {
+                          "actorId": "player",
+                          "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3"
+                        }
+                      }
+                    ],
+                    "false": []
+                  }
+                },
+                {
+                  "id": "c79052df-3064-4e26-8848-fbabedfcf232",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "0"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "b1d46377-3817-4ba4-94aa-05fe28e23222",
+                        "command": "EVENT_ACTOR_SET_SPRITE",
+                        "args": {
+                          "actorId": "player",
+                          "spriteSheetId": "4db90b99-9579-5cfe-9da8-bba0b1d50496"
+                        }
+                      }
+                    ],
+                    "false": []
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "bebe488e-3afc-4abf-ac8e-3ba3a4d2281e",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "d78c1d04-fab5-491b-9bdf-88a2097fa547",
+                  "command": "EVENT_SAVE_DATA",
+                  "args": {
+                    "saveSlot": 0
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "58aa95b1-5224-4748-bae7-ab810c7ebd2f",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Progress saved."
+                        }
+                      }
+                    ],
+                    "load": [
+                      {
+                        "id": "9adc1ac8-7c6d-45da-9c9b-3a506796a1cc",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Welcome back!"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "1750bb1a-ad61-47fe-8327-2e318b08697c",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 4
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "56294515-8515-40bf-9733-be685381b1bb",
+                  "command": "EVENT_IF_SAVED_DATA",
+                  "args": {
+                    "saveSlot": 0
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "e2637d8e-0210-4627-9545-e60b5864a3f2",
+                        "command": "EVENT_LOAD_DATA",
+                        "args": {
+                          "saveSlot": 0
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "9fb44801-8019-4944-90cb-4920349efd92",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "No save yet.\nUse Save\nprogress",
+                            "to keep your\ntrip."
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "5b2dc44c-6aab-485c-bd58-4820119f02bd",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 5
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "e0b15b70-ee28-446d-8374-140d5a95a5c7",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "STAGE PASSPORT\nRead each board\nto earn a stamp."
+                  }
+                },
+                {
+                  "id": "81571aeb-e075-4569-8903-cef8ed41f337",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "10"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "51bd2a0a-608a-44b0-afe0-7332739a1432",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Warehouse\nStamp collected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "d942d1e7-a861-4498-aeff-98a30c0bbe92",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Warehouse\nNot visited yet."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "358db65f-3ea8-4be2-b01c-a838d7db060d",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "11"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "70cc6dfb-6db0-4975-a019-a483f9994586",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Crane Stage\nStamp collected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "2f5d00cb-7e19-43ce-8b0d-c11fc1b71774",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Crane Stage\nNot visited yet."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "bcd8c20e-6b2c-4c32-a40a-04a9811ad499",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "12"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "b5d73f43-595d-463e-8386-75c9fb5e2d80",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Ship Tent\nStamp collected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "2b43ecad-5ff8-4a01-9697-040b2df86a49",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Ship Tent\nNot visited yet."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "557036ea-1644-4788-bec5-50b4212d29f7",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "13"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "e7da87c6-8f1c-4a44-8df0-79f3d00b6592",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Pier Stage\nStamp collected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "c3dc54c8-1e1e-4992-b1e7-20d76f550d77",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Pier Stage\nNot visited yet."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "b8cd7f24-3810-4d2a-ac63-7b2ccea6c83f",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "14"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "fba34fc5-6df8-4835-aeef-f11b77840cbf",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Despacio\nStamp collected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "dd47fc85-702c-49f9-ac1b-4595c9207ba5",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "Despacio\nNot visited yet."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "69c88099-2daf-4943-8fc5-6906be81acfd",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "40"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "705a25be-ac21-4506-a9be-8933abc20bda",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "DISCO BADGE\nSecret\ncollected!"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "324cc930-3ee2-42ee-8a03-b51486a9ebe9",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "DISCO BADGE\nKeep exploring."
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "88d08f22-b518-4245-a9dd-47be782d83fb",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "select"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "59a750ca-a517-406e-91cf-7e088a972a9a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "YOUR AVATAR\nChoose a look.\nChange it later."
+            }
+          },
+          {
+            "id": "5f52a38c-331c-46c5-8069-cbf1bc80f2d0",
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "0",
+              "items": 3,
+              "layout": "menu",
+              "cancelOnB": false,
+              "cancelOnLastOption": false,
+              "option1": "Cap",
+              "option2": "Cropped hair",
+              "option3": "Bob"
+            }
+          },
+          {
+            "id": "f454211d-2980-49e9-8f99-595448bb2b25",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "d9d35521-7da6-41eb-82f9-9c27b9994989",
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "player",
+                    "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "cc2e0142-6c69-4635-a120-a8e197f3f223",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "2861c933-f8d1-466c-8c17-3e15767e0616",
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "player",
+                    "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "30d89aae-7842-4568-98f8-83b563a64fab",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "bf49d918-f782-44e9-bac6-95ddd1d2b6ef",
+                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "args": {
+                    "actorId": "player",
+                    "spriteSheetId": "4db90b99-9579-5cfe-9da8-bba0b1d50496"
+                  }
+                }
+              ],
+              "false": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d437da40-c114-4ccd-9ff7-98946268cce0",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "PORTOLA POCKET\n2026 / PIER 80\nExplore your way"
+      }
+    },
+    {
+      "id": "4be96056-cf86-4ca1-b063-218d207c3fc4",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Unofficial game.\nStylized layout.\nExplore freely."
+      }
+    },
+    {
+      "id": "e147886f-9d7c-4507-9ce1-ff1e9bfdf632",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "YOUR AVATAR\nChoose a look.\nChange it later."
+      }
+    },
+    {
+      "id": "a6c32455-cda4-43bb-b170-780df50b9607",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "0",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": false,
+        "cancelOnLastOption": false,
+        "option1": "Cap",
+        "option2": "Cropped hair",
+        "option3": "Bob"
+      }
+    },
+    {
+      "id": "851f0703-a5fb-4b73-996d-ec6aaaf1cae1",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "146e56c6-4fb6-4ecd-a569-bb9ccce32e58",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "d279ce5f-d14d-49cf-b830-445ce890fab7",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "25f8d5fb-b93a-435e-bd08-15ba324f0671",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "0165bf97-9247-49e6-bdc4-ac0e944e7d49",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "f1e1f203-9213-421a-984b-4e3960adfad2",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "4db90b99-9579-5cfe-9da8-bba0b1d50496"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "b2aea6f6-f9a2-42f4-9c32-ea6654d01413",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Arrow keys: walk\nZ: read signs\nEnter: menu"
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f61+002d+0f3+002d+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+009+0f10+002+0f3+002+0f10+001b+0f3+0022+0f8+003+0f3+0027+0f!005+0f3+0027+0f!005+0f3+002+0f8+00!0f8+007+0f2+00b+0f!005+0f3+002+0f8+00!0f8+007+0f2+00b+0f!005+0f3+002+0f8+00!0f8+0014+0f!005+0f3+002+0f8+00!0f8+001a+0f3+0025+0f6+002+0f3+0025+0f6+002+0f3+0025+0f6+002+0f3+002d+0f3+002d+0f3+002d+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002+0fe+00b+0f10+002+0f3+002d+0f3+002d+0f3+002d+0f3+002d+0f3+002d+0f3+00c+0f2+001f+0f3+002+0f8+002+0f2+00e+0f8+003+0f2+004+0f3+002+0f8+0012+0f8+003+0f2+004+0f3+002+0f8+0012+0f8+009+0f3+002+0f8+0012+0f8+009+0f3+002d+0f3+002d+0f3+002d+0f32+"
+}

@@ -1,0 +1,294 @@
+{
+  "version": 2,
+  "entryZoneId": "grounds",
+  "zones": [
+    {
+      "id": "grounds",
+      "name": "Festival grounds",
+      "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+      "scenePath": "project/scenes/portola_festival_grounds/scene.gbsres",
+      "width": 512,
+      "height": 512,
+      "spawn": {
+        "x": 64,
+        "y": 264,
+        "width": 16,
+        "height": 16
+      },
+      "actors": [
+        {
+          "id": "e60e5641-d1d3-5a72-aa27-4d173dbd1d64",
+          "name": "Gate host",
+          "x": 72,
+          "y": 240,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "91d23449-637c-5140-95fc-92511f243e82",
+          "name": "Festival friend",
+          "x": 248,
+          "y": 248,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "916dae9a-da9d-507c-a80d-269e6e99716e",
+          "name": "Disco raccoon",
+          "x": 472,
+          "y": 176,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "69f676b3-574f-58ed-bf37-e133c3d55288",
+          "name": "Pier Stage set times",
+          "x": 328,
+          "y": 128,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "bee80753-5514-5ed3-9df5-3e024a1b3f24",
+          "name": "Crane Stage set times",
+          "x": 448,
+          "y": 320,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "ed693357-692e-503d-8020-f4f1366445df",
+          "name": "Food directory",
+          "x": 304,
+          "y": 376,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "7a8cd1ca-f0f5-51be-8be5-8cf99cfa7888",
+          "name": "Merch table",
+          "x": 304,
+          "y": 480,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "82a083a4-f339-5224-a7de-7647471515ad",
+          "name": "Style booth",
+          "x": 64,
+          "y": 328,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "8f1d85b3-b0d0-5e89-a0d2-56e0d7943a80",
+          "name": "Water station",
+          "x": 368,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "grounds-despacio",
+          "pairId": "despacio-grounds",
+          "triggerId": "69a53be0-1e04-5abe-bcd9-af1f45628e6b",
+          "x": 408,
+          "y": 88,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 392,
+            "y": 88,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "left"
+        },
+        {
+          "id": "grounds-warehouse",
+          "pairId": "warehouse-grounds",
+          "triggerId": "7cbc6c47-74ee-577f-8f99-56444ad44dc5",
+          "x": 272,
+          "y": 400,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 288,
+            "y": 400,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "right"
+        },
+        {
+          "id": "grounds-ship",
+          "pairId": "ship-grounds",
+          "triggerId": "11356ea1-7c0a-5c5d-8fcc-030b3dee65ad",
+          "x": 336,
+          "y": 408,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 320,
+            "y": 408,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "left"
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse interior",
+      "sceneId": "9d92f1a4-d082-5577-8146-0d3a93d37433",
+      "scenePath": "project/scenes/portola_warehouse_interior/scene.gbsres",
+      "width": 320,
+      "height": 256,
+      "spawn": {
+        "x": 272,
+        "y": 136,
+        "width": 16,
+        "height": 16
+      },
+      "actors": [
+        {
+          "id": "3efb53e7-9a3a-508b-80c0-8023bd034dd1",
+          "name": "Warehouse set times",
+          "x": 80,
+          "y": 120,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "a17fac27-93f3-5727-8f39-8ea63dcc6911",
+          "name": "Warehouse dancer",
+          "x": 184,
+          "y": 160,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "warehouse-grounds",
+          "pairId": "grounds-warehouse",
+          "triggerId": "40b3c769-befd-5986-8ce6-b9c4f6bf7f28",
+          "x": 296,
+          "y": 136,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 272,
+            "y": 136,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "left"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Ship Tent interior",
+      "sceneId": "5c2fb22a-c0ec-5cee-862f-1962db76ca55",
+      "scenePath": "project/scenes/portola_ship_tent_interior/scene.gbsres",
+      "width": 256,
+      "height": 288,
+      "spawn": {
+        "x": 32,
+        "y": 184,
+        "width": 16,
+        "height": 16
+      },
+      "actors": [
+        {
+          "id": "fbf7c2f3-dfe0-54ab-9408-c307a0382411",
+          "name": "Ship Tent set times",
+          "x": 112,
+          "y": 208,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "64376900-a4b2-53ee-8d4f-a8fb41670a7d",
+          "name": "Ship dancer",
+          "x": 176,
+          "y": 168,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "ship-grounds",
+          "pairId": "grounds-ship",
+          "triggerId": "dd03002a-2f60-54ab-9383-6c052c466a2d",
+          "x": 8,
+          "y": 184,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 32,
+            "y": 184,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "right"
+        }
+      ]
+    },
+    {
+      "id": "despacio",
+      "name": "Despacio interior",
+      "sceneId": "c5483fee-8d62-53ee-b656-a9c2c25312bf",
+      "scenePath": "project/scenes/portola_despacio_interior/scene.gbsres",
+      "width": 256,
+      "height": 256,
+      "spawn": {
+        "x": 32,
+        "y": 200,
+        "width": 16,
+        "height": 16
+      },
+      "actors": [
+        {
+          "id": "a524b469-c4dd-5c2b-b20c-0fb7e2f98808",
+          "name": "Despacio set times",
+          "x": 112,
+          "y": 96,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "3a112d94-7a73-5722-ba2e-c51175775a7f",
+          "name": "Despacio dancer",
+          "x": 168,
+          "y": 136,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "despacio-grounds",
+          "pairId": "grounds-despacio",
+          "triggerId": "7d5d1b98-fc66-58be-ac32-51f4efd57f44",
+          "x": 8,
+          "y": 200,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 32,
+            "y": 200,
+            "width": 16,
+            "height": 16
+          },
+          "direction": "right"
+        }
+      ]
+    }
+  ]
+}

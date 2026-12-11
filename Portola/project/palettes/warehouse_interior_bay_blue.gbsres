@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "62009e98-c031-5f85-b256-622faaa6722c",
+  "name": "Bay Blue",
+  "colors": [
+    "B3F1FF",
+    "27BCE8",
+    "135DA1",
+    "081F49"
+  ],
+  "defaultName": "Warehouse interior / Bay Blue",
+  "defaultColors": [
+    "BCDCD9",
+    "86B8BD",
+    "527E97",
+    "233C55"
+  ]
+}

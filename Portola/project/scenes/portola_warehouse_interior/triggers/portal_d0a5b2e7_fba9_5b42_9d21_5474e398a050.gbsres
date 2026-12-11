@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "d0a5b2e7-fba9-5b42-9d21-5474e398a050",
+  "_index": 1,
+  "symbol": "trigger_portal_d0a5b2e7_fba9_5b42_9d21_5474e398a050",
+  "prefabId": "",
+  "name": "Portal / d0a5b2e7-fba9-5b42-9d21-5474e398a050",
+  "x": 20,
+  "y": 2,
+  "width": 2,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "988b93e7-b6c5-5ba1-8009-3aa0b14a07cd",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+        "x": {
+          "type": "number",
+          "value": 24
+        },
+        "y": {
+          "type": "number",
+          "value": 38
+        },
+        "direction": "up",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

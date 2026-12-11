@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "ac5d5202-27d8-5437-8b93-86f26a6677f5",
+  "name": "warehouse / Sage and Slate",
+  "colors": [
+    "BDD3C9",
+    "779C8D",
+    "526A70",
+    "1D3534"
+  ],
+  "defaultName": "Warehouse interior / Portola Yellow",
+  "defaultColors": [
+    "FFF3B0",
+    "F7CE55",
+    "AB7E37",
+    "263A40"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "969b0faf-ddbf-5f7e-b66d-c1455cbf8cbb",
+  "name": "Bay Blue",
+  "colors": [
+    "D8FDFF",
+    "38D5F5",
+    "137ED7",
+    "06305F"
+  ],
+  "defaultName": "Ship Tent interior / Bay Blue",
+  "defaultColors": [
+    "BCDCD9",
+    "86B8BD",
+    "527E97",
+    "233C55"
+  ]
+}

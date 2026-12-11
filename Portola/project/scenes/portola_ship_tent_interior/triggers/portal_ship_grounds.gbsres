@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "dd03002a-2f60-54ab-9383-6c052c466a2d",
+  "_index": 0,
+  "symbol": "trigger_portal_ship_grounds",
+  "prefabId": "",
+  "name": "Portal / ship-grounds",
+  "x": 1,
+  "y": 23,
+  "width": 2,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "63c2dcf1-b72e-58e7-aee6-f2cbac8c039e",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+        "x": {
+          "type": "number",
+          "value": 40
+        },
+        "y": {
+          "type": "number",
+          "value": 51
+        },
+        "direction": "left",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

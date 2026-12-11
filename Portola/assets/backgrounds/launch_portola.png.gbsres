@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "7b3d4138-3cfc-5b14-9645-8204393cfce4",
+  "name": "Portola / launch_portola",
+  "symbol": "bg_portola_launch_portola",
+  "tileColors": "02168+",
+  "filename": "launch_portola.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+Portola/build/
+Portola/save-states/
+Portola/captures/
+Portola/artifacts/
+Portola/tools/content-plan.json
+Portola/tools/import-plan.json
+Portola/tools/figma-source.json
+Portola/tools/zone-scripts-plan.json
+Portola/tools/zones-layout.json
+Portola/tools/festival-art-plan.json
+Portola/tools/dancer-plan.json
+Portola/tools/milestone-plan.json
+Portola/tools/stage-layout.json

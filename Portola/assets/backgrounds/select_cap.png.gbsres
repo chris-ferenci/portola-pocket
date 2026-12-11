@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "634edf05-f88e-5200-9e0f-31f4d6717f54",
+  "name": "Portola / select_cap",
+  "symbol": "bg_portola_select_cap",
+  "tileColors": "0250+006+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+007e+",
+  "filename": "select_cap.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

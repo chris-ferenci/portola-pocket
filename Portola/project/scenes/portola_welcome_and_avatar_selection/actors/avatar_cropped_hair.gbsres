@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "7a28fb17-fee8-5228-914e-963674bee8ed",
+  "_index": 1,
+  "symbol": "actor_avatar_cropped_hair",
+  "prefabId": "",
+  "name": "Avatar / Crop",
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "b208da45-5e69-5dec-abf4-85e6660b3c1e"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -1,0 +1,1445 @@
+{
+  "version": 2,
+  "fileKey": "8pi4KscfeEGSfekXS3WoWY",
+  "entryZoneId": "grounds",
+  "zones": [
+    {
+      "id": "grounds",
+      "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+      "mapNodeId": "9:521",
+      "width": 512,
+      "height": 512,
+      "solids": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 504,
+          "width": 512,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 512,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 504,
+          "y": 0,
+          "width": 8,
+          "height": 512,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 496,
+          "y": 0,
+          "width": 16,
+          "height": 512,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 496,
+          "width": 512,
+          "height": 16,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 40,
+          "y": 16,
+          "width": 168,
+          "height": 136,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 224,
+          "y": 40,
+          "width": 96,
+          "height": 128,
+          "owner": "World / Stage / PIER"
+        },
+        {
+          "x": 424,
+          "y": 40,
+          "width": 64,
+          "height": 80,
+          "owner": "World / Stage / DESPACIO"
+        },
+        {
+          "x": 96,
+          "y": 336,
+          "width": 176,
+          "height": 128,
+          "owner": "World / Stage / WAREHOUSE"
+        },
+        {
+          "x": 352,
+          "y": 344,
+          "width": 64,
+          "height": 128,
+          "owner": "World / Stage / SHIP TENT"
+        },
+        {
+          "x": 440,
+          "y": 344,
+          "width": 56,
+          "height": 128,
+          "owner": "World / Stage / CRANE"
+        },
+        {
+          "x": 288,
+          "y": 336,
+          "width": 64,
+          "height": 32,
+          "owner": "World / Booth / FOOD"
+        },
+        {
+          "x": 280,
+          "y": 448,
+          "width": 64,
+          "height": 32,
+          "owner": "World / Booth / MERCH"
+        },
+        {
+          "x": 40,
+          "y": 288,
+          "width": 64,
+          "height": 32,
+          "owner": "World / Booth / STYLE"
+        },
+        {
+          "x": 344,
+          "y": 192,
+          "width": 64,
+          "height": 32,
+          "owner": "World / Booth / WATER"
+        },
+        {
+          "x": 360,
+          "y": 264,
+          "width": 40,
+          "height": 40,
+          "owner": "World / Watering hole"
+        },
+        {
+          "x": 24,
+          "y": 232,
+          "width": 8,
+          "height": 24,
+          "owner": "World / Entrance arch"
+        },
+        {
+          "x": 112,
+          "y": 232,
+          "width": 8,
+          "height": 24,
+          "owner": "World / Entrance arch"
+        },
+        {
+          "x": 456,
+          "y": 240,
+          "width": 16,
+          "height": 8,
+          "owner": "World / Palm planter 1"
+        },
+        {
+          "x": 456,
+          "y": 280,
+          "width": 16,
+          "height": 8,
+          "owner": "World / Palm planter 2"
+        },
+        {
+          "x": 192,
+          "y": 208,
+          "width": 16,
+          "height": 8,
+          "owner": "World / Palm planter 3"
+        },
+        {
+          "x": 144,
+          "y": 304,
+          "width": 16,
+          "height": 8,
+          "owner": "World / Palm planter 4"
+        },
+        {
+          "x": 168,
+          "y": 192,
+          "width": 32,
+          "height": 16,
+          "owner": "World / Courtyard bench 1"
+        },
+        {
+          "x": 200,
+          "y": 288,
+          "width": 32,
+          "height": 16,
+          "owner": "World / Courtyard bench 2"
+        },
+        {
+          "x": 432,
+          "y": 192,
+          "width": 32,
+          "height": 16,
+          "owner": "World / Courtyard bench 3"
+        },
+        {
+          "x": 352,
+          "y": 56,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 352,
+          "y": 80,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 352,
+          "y": 104,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 352,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 352,
+          "y": 152,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 376,
+          "y": 56,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 376,
+          "y": 80,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 376,
+          "y": 104,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 376,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 376,
+          "y": 152,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 424,
+          "y": 272,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 448,
+          "y": 272,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 472,
+          "y": 272,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 472,
+          "y": 296,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 64,
+          "y": 368,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 64,
+          "y": 392,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 64,
+          "y": 416,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 440,
+          "y": 136,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 440,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 464,
+          "y": 136,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 464,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        }
+      ],
+      "actors": [
+        {
+          "id": "e60e5641-d1d3-5a72-aa27-4d173dbd1d64",
+          "name": "Gate host",
+          "x": 72,
+          "y": 240,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "91d23449-637c-5140-95fc-92511f243e82",
+          "name": "Festival friend",
+          "x": 248,
+          "y": 248,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "916dae9a-da9d-507c-a80d-269e6e99716e",
+          "name": "Disco raccoon",
+          "x": 472,
+          "y": 176,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "69f676b3-574f-58ed-bf37-e133c3d55288",
+          "name": "Pier Stage set times",
+          "x": 328,
+          "y": 128,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "bee80753-5514-5ed3-9df5-3e024a1b3f24",
+          "name": "Crane Stage set times",
+          "x": 448,
+          "y": 320,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "ed693357-692e-503d-8020-f4f1366445df",
+          "name": "Food directory",
+          "x": 312,
+          "y": 376,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "7a8cd1ca-f0f5-51be-8be5-8cf99cfa7888",
+          "name": "Merch table",
+          "x": 304,
+          "y": 480,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "82a083a4-f339-5224-a7de-7647471515ad",
+          "name": "Style booth",
+          "x": 64,
+          "y": 328,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "8f1d85b3-b0d0-5e89-a0d2-56e0d7943a80",
+          "name": "Water station",
+          "x": 368,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "grounds-despacio",
+          "pairId": "despacio-grounds",
+          "triggerId": "69a53be0-1e04-5abe-bcd9-af1f45628e6b",
+          "direction": "left",
+          "x": 408,
+          "y": 88,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 392,
+            "y": 88,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "grounds-warehouse",
+          "pairId": "warehouse-grounds",
+          "triggerId": "7cbc6c47-74ee-577f-8f99-56444ad44dc5",
+          "direction": "right",
+          "x": 272,
+          "y": 400,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 288,
+            "y": 400,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "grounds-ship",
+          "pairId": "ship-grounds",
+          "triggerId": "11356ea1-7c0a-5c5d-8fcc-030b3dee65ad",
+          "direction": "left",
+          "x": 336,
+          "y": 408,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 320,
+            "y": 408,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "grounds-warehouse-north",
+          "pairId": "warehouse-north-grounds",
+          "triggerId": "3c53d66b-085b-5b5a-9170-86eeeb7ad914",
+          "direction": "up",
+          "x": 192,
+          "y": 320,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 192,
+            "y": 304,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "grounds-ship-north",
+          "pairId": "ship-north-grounds",
+          "triggerId": "0d15bd24-602c-522d-b515-f4345a2c6b3a",
+          "direction": "up",
+          "x": 376,
+          "y": 328,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 376,
+            "y": 304,
+            "width": 16,
+            "height": 16
+          }
+        }
+      ],
+      "spawn": {
+        "x": 64,
+        "y": 264,
+        "width": 16,
+        "height": 16
+      },
+      "palettes": [
+        {
+          "id": "faa32395-c334-5e95-a878-7c6d4a570c8f",
+          "name": "Harbor Stone",
+          "slot": 0,
+          "colors": [
+            "CED7D3",
+            "898F92",
+            "6C7275",
+            "273A39"
+          ]
+        },
+        {
+          "id": "044cce72-c3bf-5591-8786-4bd48cfab982",
+          "name": "Sage and Slate",
+          "slot": 1,
+          "colors": [
+            "D7E4DD",
+            "92B4A3",
+            "6C7275",
+            "273A39"
+          ]
+        },
+        {
+          "id": "ad0fcec5-4ac7-5a73-acb6-5f546f468bdb",
+          "name": "Bay Blue",
+          "slot": 2,
+          "colors": [
+            "D8FDFF",
+            "38D5F5",
+            "137ED7",
+            "06305F"
+          ]
+        },
+        {
+          "id": "b66dd6e8-efe1-5fa7-82e8-cd8f38230010",
+          "name": "Portola Blue",
+          "slot": 3,
+          "colors": [
+            "DDF4FF",
+            "4D9FFF",
+            "244FDD",
+            "101D68"
+          ]
+        },
+        {
+          "id": "9276d6a0-cd1a-5a48-a17e-ab5367136f71",
+          "name": "Ship Coral",
+          "slot": 4,
+          "colors": [
+            "FFF1E1",
+            "FF945F",
+            "D8495C",
+            "4B2444"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "sceneId": "9d92f1a4-d082-5577-8146-0d3a93d37433",
+      "mapNodeId": "9:1056",
+      "width": 320,
+      "height": 256,
+      "solids": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 248,
+          "width": 320,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 256,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 312,
+          "y": 0,
+          "width": 8,
+          "height": 256,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 24,
+          "y": 32,
+          "width": 40,
+          "height": 176,
+          "owner": "World / Stage / WAREHOUSE"
+        },
+        {
+          "x": 192,
+          "y": 64,
+          "width": 40,
+          "height": 24,
+          "owner": "World / Sound booth"
+        },
+        {
+          "x": 112,
+          "y": 48,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Pillars"
+        },
+        {
+          "x": 112,
+          "y": 184,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Pillars"
+        },
+        {
+          "x": 248,
+          "y": 48,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Pillars"
+        },
+        {
+          "x": 248,
+          "y": 184,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Pillars"
+        },
+        {
+          "x": 96,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 96,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 96,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 128,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 128,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 128,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 128,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3efb53e7-9a3a-508b-80c0-8023bd034dd1",
+          "name": "Warehouse set times",
+          "x": 80,
+          "y": 120,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "a17fac27-93f3-5727-8f39-8ea63dcc6911",
+          "name": "Warehouse dancer",
+          "x": 184,
+          "y": 160,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "warehouse-grounds",
+          "pairId": "grounds-warehouse",
+          "triggerId": "40b3c769-befd-5986-8ce6-b9c4f6bf7f28",
+          "direction": "left",
+          "x": 296,
+          "y": 136,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 272,
+            "y": 136,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "warehouse-north-grounds",
+          "pairId": "grounds-warehouse-north",
+          "triggerId": "d0a5b2e7-fba9-5b42-9d21-5474e398a050",
+          "direction": "up",
+          "x": 224,
+          "y": 224,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 224,
+            "y": 200,
+            "width": 16,
+            "height": 16
+          }
+        }
+      ],
+      "spawn": {
+        "x": 272,
+        "y": 136,
+        "width": 16,
+        "height": 16
+      },
+      "palettes": [
+        {
+          "id": "2325724e-eb20-5f11-ae8b-78a42990b075",
+          "name": "Harbor Stone",
+          "slot": 0,
+          "colors": [
+            "829493",
+            "5D7279",
+            "394E5B",
+            "182D38"
+          ]
+        },
+        {
+          "id": "ac5d5202-27d8-5437-8b93-86f26a6677f5",
+          "name": "Sage and Slate",
+          "slot": 1,
+          "colors": [
+            "BDD3C9",
+            "779C8D",
+            "526A70",
+            "1D3534"
+          ]
+        },
+        {
+          "id": "62009e98-c031-5f85-b256-622faaa6722c",
+          "name": "Bay Blue",
+          "slot": 2,
+          "colors": [
+            "B3F1FF",
+            "27BCE8",
+            "135DA1",
+            "081F49"
+          ]
+        },
+        {
+          "id": "266e4593-5ca8-50f6-b306-44f789223ab6",
+          "name": "Portola Blue",
+          "slot": 3,
+          "colors": [
+            "D8F6FF",
+            "53B6FF",
+            "153C89",
+            "080F3B"
+          ]
+        },
+        {
+          "id": "7e78f0e3-acb8-5e52-995f-e61fb358464d",
+          "name": "Ship Coral",
+          "slot": 4,
+          "colors": [
+            "FFE0CF",
+            "FF987E",
+            "B93F67",
+            "381A3C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "sceneId": "5c2fb22a-c0ec-5cee-862f-1962db76ca55",
+      "mapNodeId": "9:1368",
+      "width": 256,
+      "height": 288,
+      "solids": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 280,
+          "width": 256,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 288,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 248,
+          "y": 0,
+          "width": 8,
+          "height": 288,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 24,
+          "y": 232,
+          "width": 208,
+          "height": 32,
+          "owner": "World / Stage / SHIP TENT"
+        },
+        {
+          "x": 24,
+          "y": 48,
+          "width": 8,
+          "height": 16,
+          "owner": "World / Tent beams"
+        },
+        {
+          "x": 216,
+          "y": 48,
+          "width": 8,
+          "height": 16,
+          "owner": "World / Tent beams"
+        },
+        {
+          "x": 24,
+          "y": 144,
+          "width": 8,
+          "height": 16,
+          "owner": "World / Tent beams"
+        },
+        {
+          "x": 216,
+          "y": 144,
+          "width": 8,
+          "height": 16,
+          "owner": "World / Tent beams"
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 48,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 48,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 48,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 48,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 80,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 80,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 80,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 80,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 80,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 160,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 192,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 192,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 192,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 192,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 192,
+          "y": 208,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        }
+      ],
+      "actors": [
+        {
+          "id": "fbf7c2f3-dfe0-54ab-9408-c307a0382411",
+          "name": "Ship Tent set times",
+          "x": 112,
+          "y": 208,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "64376900-a4b2-53ee-8d4f-a8fb41670a7d",
+          "name": "Ship dancer",
+          "x": 176,
+          "y": 168,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "ship-grounds",
+          "pairId": "grounds-ship",
+          "triggerId": "dd03002a-2f60-54ab-9383-6c052c466a2d",
+          "direction": "right",
+          "x": 8,
+          "y": 184,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 32,
+            "y": 184,
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "id": "ship-north-grounds",
+          "pairId": "grounds-ship-north",
+          "triggerId": "dbc24525-9e32-55c5-9524-3825e3534466",
+          "direction": "down",
+          "x": 112,
+          "y": 16,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 112,
+            "y": 40,
+            "width": 16,
+            "height": 16
+          }
+        }
+      ],
+      "spawn": {
+        "x": 32,
+        "y": 184,
+        "width": 16,
+        "height": 16
+      },
+      "palettes": [
+        {
+          "id": "c18703e5-9041-5dbe-9ec8-4f8659682089",
+          "name": "Harbor Stone",
+          "slot": 0,
+          "colors": [
+            "CED7D3",
+            "898F92",
+            "6C7275",
+            "273A39"
+          ]
+        },
+        {
+          "id": "8bc35bee-67cc-5f04-974c-3d68b1a98c63",
+          "name": "Sage and Slate",
+          "slot": 1,
+          "colors": [
+            "D7E4DD",
+            "92B4A3",
+            "6C7275",
+            "273A39"
+          ]
+        },
+        {
+          "id": "969b0faf-ddbf-5f7e-b66d-c1455cbf8cbb",
+          "name": "Bay Blue",
+          "slot": 2,
+          "colors": [
+            "D8FDFF",
+            "38D5F5",
+            "137ED7",
+            "06305F"
+          ]
+        },
+        {
+          "id": "a321c0bc-e6b2-5a04-8366-c447879978f0",
+          "name": "Portola Blue",
+          "slot": 3,
+          "colors": [
+            "DDF4FF",
+            "4D9FFF",
+            "244FDD",
+            "101D68"
+          ]
+        },
+        {
+          "id": "bc4f7e6c-a19d-54b3-ab81-5ae3b66a0fd6",
+          "name": "Ship Coral",
+          "slot": 4,
+          "colors": [
+            "FFF1E1",
+            "FF945F",
+            "D8495C",
+            "4B2444"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "despacio",
+      "sceneId": "c5483fee-8d62-53ee-b656-a9c2c25312bf",
+      "mapNodeId": "9:1649",
+      "width": 256,
+      "height": 256,
+      "solids": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 248,
+          "width": 256,
+          "height": 8,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 256,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 248,
+          "y": 0,
+          "width": 8,
+          "height": 256,
+          "owner": "World / Ground"
+        },
+        {
+          "x": 24,
+          "y": 32,
+          "width": 16,
+          "height": 24,
+          "owner": "World / Sound system"
+        },
+        {
+          "x": 208,
+          "y": 32,
+          "width": 16,
+          "height": 24,
+          "owner": "World / Sound system"
+        },
+        {
+          "x": 24,
+          "y": 176,
+          "width": 16,
+          "height": 24,
+          "owner": "World / Sound system"
+        },
+        {
+          "x": 208,
+          "y": 176,
+          "width": 16,
+          "height": 24,
+          "owner": "World / Sound system"
+        },
+        {
+          "x": 56,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 56,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 56,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 56,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 88,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 88,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 88,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 88,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 144,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 144,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 144,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 144,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 184,
+          "y": 64,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 184,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 184,
+          "y": 128,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        },
+        {
+          "x": 184,
+          "y": 160,
+          "width": 16,
+          "height": 16,
+          "owner": "World / Ambient stage crowds"
+        }
+      ],
+      "actors": [
+        {
+          "id": "a524b469-c4dd-5c2b-b20c-0fb7e2f98808",
+          "name": "Despacio set times",
+          "x": 112,
+          "y": 96,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "id": "3a112d94-7a73-5722-ba2e-c51175775a7f",
+          "name": "Despacio dancer",
+          "x": 168,
+          "y": 136,
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "portals": [
+        {
+          "id": "despacio-grounds",
+          "pairId": "grounds-despacio",
+          "triggerId": "7d5d1b98-fc66-58be-ac32-51f4efd57f44",
+          "direction": "right",
+          "x": 8,
+          "y": 200,
+          "width": 16,
+          "height": 16,
+          "arrival": {
+            "x": 32,
+            "y": 200,
+            "width": 16,
+            "height": 16
+          }
+        }
+      ],
+      "spawn": {
+        "x": 32,
+        "y": 200,
+        "width": 16,
+        "height": 16
+      },
+      "palettes": [
+        {
+          "id": "8343cb0c-b5d6-57c0-b708-cab986b15ebe",
+          "name": "Harbor Stone",
+          "slot": 0,
+          "colors": [
+            "829493",
+            "5D7279",
+            "394E5B",
+            "182D38"
+          ]
+        },
+        {
+          "id": "d12be824-dade-5c52-8565-e1cb53811ec5",
+          "name": "Sage and Slate",
+          "slot": 1,
+          "colors": [
+            "BDD3C9",
+            "779C8D",
+            "526A70",
+            "1D3534"
+          ]
+        },
+        {
+          "id": "63a77eb0-1ee2-5c9c-8cd4-c4a86e23f074",
+          "name": "Bay Blue",
+          "slot": 2,
+          "colors": [
+            "B3F1FF",
+            "27BCE8",
+            "135DA1",
+            "081F49"
+          ]
+        },
+        {
+          "id": "32b25546-8cc9-5943-8c63-e98f80be56f0",
+          "name": "Portola Blue",
+          "slot": 3,
+          "colors": [
+            "D8F6FF",
+            "53B6FF",
+            "153C89",
+            "080F3B"
+          ]
+        },
+        {
+          "id": "5fba86f0-f1ec-5841-9e67-224d2201729b",
+          "name": "Ship Coral",
+          "slot": 4,
+          "colors": [
+            "FFE0CF",
+            "FF987E",
+            "B93F67",
+            "381A3C"
+          ]
+        }
+      ]
+    }
+  ]
+}

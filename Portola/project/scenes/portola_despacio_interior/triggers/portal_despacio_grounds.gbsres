@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "7d5d1b98-fc66-58be-ac32-51f4efd57f44",
+  "_index": 0,
+  "symbol": "trigger_portal_despacio_grounds",
+  "prefabId": "",
+  "name": "Portal / despacio-grounds",
+  "x": 1,
+  "y": 18,
+  "width": 2,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "79a5fe0f-e455-5f62-82c7-8a3f1a29e7ec",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "6524a0df-2b83-5952-b31f-63b95fb735cc",
+        "x": {
+          "type": "number",
+          "value": 49
+        },
+        "y": {
+          "type": "number",
+          "value": 11
+        },
+        "direction": "left",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

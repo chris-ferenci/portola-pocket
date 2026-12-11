@@ -1,0 +1,131 @@
+{
+  "fileKey": "8pi4KscfeEGSfekXS3WoWY",
+  "sessionId": "0cb4c1ac-0acf-4b49-a4a5-9158c1d9a960",
+  "mapNodeId": "2:262",
+  "boardNodeId": "2:254",
+  "sceneId": "cfe0309a-920b-5405-ac40-ff448a7132ca",
+  "palettes": [
+    {
+      "id": "10193b63-f400-57f2-9bb0-0e753450ab90",
+      "name": "Concrete"
+    },
+    {
+      "id": "f7332088-7716-557d-a4da-22178747e09b",
+      "name": "Portola Yellow"
+    },
+    {
+      "id": "62d5c69f-7d9a-5a4f-8264-c061e3cc3308",
+      "name": "Bay Blue"
+    },
+    {
+      "id": "9d6eb408-414d-5e60-9120-1010db49189c",
+      "name": "Warehouse Lilac"
+    },
+    {
+      "id": "5ee012b6-abe6-5837-bc51-2f9c3622dda2",
+      "name": "Ship Coral"
+    }
+  ],
+  "variables": [
+    {
+      "slot": 0,
+      "shade": 0,
+      "id": "VariableID:2:44"
+    },
+    {
+      "slot": 0,
+      "shade": 1,
+      "id": "VariableID:2:45"
+    },
+    {
+      "slot": 0,
+      "shade": 2,
+      "id": "VariableID:2:46"
+    },
+    {
+      "slot": 0,
+      "shade": 3,
+      "id": "VariableID:2:47"
+    },
+    {
+      "slot": 1,
+      "shade": 0,
+      "id": "VariableID:2:48"
+    },
+    {
+      "slot": 1,
+      "shade": 1,
+      "id": "VariableID:2:49"
+    },
+    {
+      "slot": 1,
+      "shade": 2,
+      "id": "VariableID:2:50"
+    },
+    {
+      "slot": 1,
+      "shade": 3,
+      "id": "VariableID:2:51"
+    },
+    {
+      "slot": 2,
+      "shade": 0,
+      "id": "VariableID:2:52"
+    },
+    {
+      "slot": 2,
+      "shade": 1,
+      "id": "VariableID:2:53"
+    },
+    {
+      "slot": 2,
+      "shade": 2,
+      "id": "VariableID:2:54"
+    },
+    {
+      "slot": 2,
+      "shade": 3,
+      "id": "VariableID:2:55"
+    },
+    {
+      "slot": 3,
+      "shade": 0,
+      "id": "VariableID:2:56"
+    },
+    {
+      "slot": 3,
+      "shade": 1,
+      "id": "VariableID:2:57"
+    },
+    {
+      "slot": 3,
+      "shade": 2,
+      "id": "VariableID:2:58"
+    },
+    {
+      "slot": 3,
+      "shade": 3,
+      "id": "VariableID:2:59"
+    },
+    {
+      "slot": 4,
+      "shade": 0,
+      "id": "VariableID:2:60"
+    },
+    {
+      "slot": 4,
+      "shade": 1,
+      "id": "VariableID:2:61"
+    },
+    {
+      "slot": 4,
+      "shade": 2,
+      "id": "VariableID:2:62"
+    },
+    {
+      "slot": 4,
+      "shade": 3,
+      "id": "VariableID:2:63"
+    }
+  ]
+}

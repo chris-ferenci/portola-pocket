@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f25047b4-d6a2-5354-bc5f-250459e41768",
+  "name": "Portola / ship / 0b6dbbee2c74",
+  "symbol": "bg_portola_ship_0b6dbbee2c74",
+  "tileColors": "002e+01!02!01!001d+01!0033+041c+0025+04!0017+04!007+04!0017+04!00146+041c+005+04!0017+04!0065+01!001f+01!00a1+041a+006+041a+006+041a+006+041a+0063+",
+  "filename": "zone_ship_0b6dbbee2c74.png",
+  "width": 32,
+  "height": 36,
+  "imageWidth": 256,
+  "imageHeight": 288,
+  "autoColor": false
+}

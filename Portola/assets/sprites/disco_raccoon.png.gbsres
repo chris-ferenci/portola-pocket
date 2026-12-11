@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "ecd9aa7c-1e33-5383-8b39-07ffe7d5dc3d",
+  "name": "Disco Raccoon",
+  "symbol": "sprite_disco_raccoon",
+  "states": [
+    {
+      "id": "c04c52c0-f6cf-55c3-a4be-c8ef4726085b",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "a5599abb-06e9-59f4-851f-7b9747733320",
+          "frames": [
+            {
+              "id": "59b7f588-dd13-58a1-91a7-9747d94dd9dc",
+              "tiles": [
+                {
+                  "id": "47bf075d-2c92-573c-a23b-33c0e9f1a91a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "27d7ba70-5936-5185-a858-dac12fd01ba4",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "72de8c0d-6875-54b9-8226-f7a7fbbc90e1",
+          "frames": [
+            {
+              "id": "297e290d-811f-59b4-b951-5a6181a26a71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1402972e-9013-5030-8827-bad5da35dadd",
+          "frames": [
+            {
+              "id": "1f174310-819c-58f9-8d5d-de36aeda7a3d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cbdbcab8-fe31-5373-a315-374b25793b89",
+          "frames": [
+            {
+              "id": "ebc8cef9-9d4a-592a-b515-06eccc0fea79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02328e90-c521-5cd8-a3f2-5ee2e08f8ca2",
+          "frames": [
+            {
+              "id": "4a883b9c-f015-5390-997e-025ff8f86af8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8bd03e2-55c5-5772-948c-c838442e8342",
+          "frames": [
+            {
+              "id": "9525f5cb-9884-5f3c-bceb-96b63f60ff20",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aec9d48f-39cd-551d-847f-8cbb93e92ea5",
+          "frames": [
+            {
+              "id": "ad0c4c9a-a5db-544c-b45a-4185626feda0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6a275849-2b8d-5287-8669-d39636d0bbd1",
+          "frames": [
+            {
+              "id": "b5aa6a42-807e-5729-8114-fd626be239bf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "disco_raccoon.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "e33ce49dadc1c5692e497ae7de2d46d801fea63a"
+}

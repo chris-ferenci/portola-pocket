@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "675f530b-b2c8-5f2f-aa28-8452803ba630",
+  "name": "Despacio / Battle meters",
+  "symbol": "bg_despacio_battle_meters",
+  "tileColors": "",
+  "filename": "despacio_dance_battle_v2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

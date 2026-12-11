@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "7cbc6c47-74ee-577f-8f99-56444ad44dc5",
+  "_index": 1,
+  "symbol": "trigger_portal_grounds_warehouse",
+  "prefabId": "",
+  "name": "Portal / grounds-warehouse",
+  "x": 34,
+  "y": 50,
+  "width": 2,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "5efbb807-2e59-5fce-b73e-0ad30e9f7bec",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "9d92f1a4-d082-5577-8146-0d3a93d37433",
+        "x": {
+          "type": "number",
+          "value": 34
+        },
+        "y": {
+          "type": "number",
+          "value": 17
+        },
+        "direction": "left",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

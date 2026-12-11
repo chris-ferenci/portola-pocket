@@ -1,0 +1,109 @@
+{
+  "_resourceType": "trigger",
+  "id": "4bf058e6-938c-5d7b-b720-a0100173a356",
+  "_index": 1,
+  "symbol": "trigger_encounter_despacio_dance_floor_approach",
+  "prefabId": "",
+  "name": "Encounter / Despacio dance-floor approach",
+  "x": 3,
+  "y": 14,
+  "width": 3,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "126"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "127"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "127",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "56ba6100-b255-5b91-bf9f-153b2760d9c0"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "128",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "8522b2e9-b0b3-53a9-82f3-67a7b9003e68"
+                },
+                {
+                  "command": "EVENT_ACTOR_GET_POSITION",
+                  "args": {
+                    "actorId": "player",
+                    "vectorX": "130",
+                    "vectorY": "131",
+                    "units": "tiles"
+                  },
+                  "id": "1be40228-5e46-5bbb-a18c-6a65be6e61d6"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "2e0e1348-b284-5100-93e0-8f06977ae2aa",
+                    "x": {
+                      "type": "number",
+                      "value": 4
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 10
+                    },
+                    "direction": "up",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "6d56f59b-3b58-540c-a166-bedb4d29ea5b"
+                }
+              ],
+              "false": []
+            },
+            "id": "716446e9-585c-545e-928b-14342e384314"
+          }
+        ],
+        "false": []
+      },
+      "id": "ce9ecf71-3e32-5ab8-8834-7685e36c6f1a"
+    }
+  ],
+  "leaveScript": []
+}

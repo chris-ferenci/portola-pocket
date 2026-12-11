@@ -1,0 +1,707 @@
+{
+  "_resourceType": "actor",
+  "id": "ed693357-692e-503d-8020-f4f1366445df",
+  "_index": 5,
+  "symbol": "actor_food_directory",
+  "prefabId": "",
+  "name": "Food directory",
+  "coordinateType": "tiles",
+  "x": 39,
+  "y": 47,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {
+        "__portolaProgress": true
+      },
+      "id": "afaf0e52-956d-5af1-915a-2ade51911a71"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "52"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "52",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "6cfff932-fd72-523a-8b09-199ae88ffb47"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "111"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__portolaProgress": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "111",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__portolaProgress": true
+                  },
+                  "id": "47764505-d081-512e-b937-4a9bbea3fca4"
+                },
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "90",
+                    "operation": "add",
+                    "other": "val",
+                    "value": 5,
+                    "clamp": true,
+                    "__portolaProgress": true
+                  },
+                  "id": "106a5d07-72f5-5261-95e8-2bf6496d27f9"
+                }
+              ],
+              "false": []
+            },
+            "id": "c79de57b-8457-5a24-ae97-c00ee050520b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "tone",
+                    "frequency": 880,
+                    "duration": 0.08,
+                    "wait": true,
+                    "priority": "medium"
+                  },
+                  "id": "b02027e5-e390-5488-b76f-05bb37a7ed73"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "tone",
+                    "frequency": 1175,
+                    "duration": 0.1,
+                    "wait": true,
+                    "priority": "medium"
+                  },
+                  "id": "3897a3af-1cce-5ffa-843d-2e2b16b88376"
+                }
+              ],
+              "false": []
+            },
+            "id": "6347097a-cc97-5da5-a611-d5a086170a80"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "FOOD DISCOVERED\nMemory collected"
+            },
+            "id": "7a62a48b-c2c1-5d47-994d-9ca8ca210cdf"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "50"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "51"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "52"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 1
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "53"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 0
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "53",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    },
+                                    "id": "aed7b976-dab9-52d3-a51e-cef25c2af0ac"
+                                  },
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "112"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__portolaProgress": true
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "112",
+                                            "value": {
+                                              "type": "number",
+                                              "value": 1
+                                            },
+                                            "__portolaProgress": true
+                                          },
+                                          "id": "7d299ad4-ceb2-5406-b30d-7baeb304ad7b"
+                                        },
+                                        {
+                                          "command": "EVENT_VARIABLE_MATH",
+                                          "args": {
+                                            "vectorX": "90",
+                                            "operation": "add",
+                                            "other": "val",
+                                            "value": 20,
+                                            "clamp": true,
+                                            "__portolaProgress": true
+                                          },
+                                          "id": "cbc51ca8-9329-5cf2-8ed6-a79803773bda"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "07a36e5c-ccca-5ae7-b116-a0dd892140ad"
+                                  },
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "55"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      }
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "tone",
+                                            "frequency": 880,
+                                            "duration": 0.08,
+                                            "wait": true,
+                                            "priority": "medium"
+                                          },
+                                          "id": "72e612cf-fd41-5fe4-8927-cc28b9170db9"
+                                        },
+                                        {
+                                          "command": "EVENT_SOUND_PLAY_EFFECT",
+                                          "args": {
+                                            "type": "tone",
+                                            "frequency": 1175,
+                                            "duration": 0.1,
+                                            "wait": true,
+                                            "priority": "medium"
+                                          },
+                                          "id": "308ef1da-fdcb-52ab-9957-6add712be962"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "53bcfd27-d627-5444-aa10-3468deab8d2f"
+                                  },
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": "EXPLORER BADGE!\nYour first three\nmemories earned."
+                                    },
+                                    "id": "631afd59-ab7c-59cb-ad28-97f8491a69fd"
+                                  },
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "Keep exploring.\nFive stage\nstamps",
+                                        "and secrets\nwait!"
+                                      ]
+                                    },
+                                    "id": "cdd1eb6c-f0b6-5f92-872a-6b08b9f57221"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "bb0568c0-152b-57e3-840f-bea7e1e36b6a"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "8f3fb9d4-20e8-5810-b403-895724a70887"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "1d9dbcd4-ad60-5197-8666-a7d7e574689a"
+                }
+              ],
+              "false": []
+            },
+            "id": "65277949-fa63-56e3-b7f6-18bd901c2e0e"
+          }
+        ],
+        "false": []
+      },
+      "id": "6dc5877c-be13-5852-88c1-1346e16af1a3"
+    },
+    {
+      "id": "38cb76e1-ac2a-5d65-a6ae-cb93077e63cd",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "FOOD DIRECTORY\n2026 vendor\npicks",
+          "Browse the list."
+        ]
+      }
+    },
+    {
+      "id": "e757d870-5ffc-5238-a151-f49ce07647ab",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Senor Sisig"
+      }
+    },
+    {
+      "id": "4d55f7b3-7d65-577b-865b-be2bed01d5fa",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Smish Smash"
+      }
+    },
+    {
+      "id": "815456d9-489e-5def-b7fc-5dd8c62374a2",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Saigon Sandwich"
+      }
+    },
+    {
+      "id": "9f1e0bd6-c075-5cfe-96b5-2b28953a1daf",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Humphry Slocombe"
+      }
+    },
+    {
+      "id": "f13a6653-68ab-5eef-9c3f-ff3f051adbd3",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Noodle Boys"
+      }
+    },
+    {
+      "id": "70c262d8-8394-5593-8c39-ccdc1a14a4ab",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Sunrise Deli"
+      }
+    },
+    {
+      "id": "ad62caf2-2eee-5b9e-8038-1491f636b446",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Vendor selection\nfrom official\n2026 food guide."
+      }
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 16,
+        "__portolaProgress": true
+      },
+      "id": "e1c668ef-daaf-53db-b7af-d4796b97fd7f"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "STAMPS",
+        "x": 1,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "44e4544f-f87d-5e79-ac52-6c1031e60bb8"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "RACCOON",
+        "x": 11,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "fe46a7b9-9a6f-529c-bdb4-61f27c8de265"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$0090$ RB",
+        "x": 11,
+        "y": 1,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "f9cd69c7-763b-5568-9d39-01ae13428beb"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "P",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "93a0ce58-f35a-55ac-a9d4-af83fc8c83ea"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "4aa4874d-38ab-51bf-9d33-331278d5f289"
+          }
+        ]
+      },
+      "id": "c09924d2-6a83-5050-8551-6f9c4ea98ede"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "W",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "8781b2ce-fd11-52d5-bd61-7a887b24a8ce"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "e9c73740-21a7-5664-ba8b-c91f5bf042a2"
+          }
+        ]
+      },
+      "id": "7f0e9d92-eab6-5c1d-8ede-f3aa3268bf04"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "12"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "S",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "ec7eeb56-36bd-5f42-b475-1c1f9b336a20"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "4c209a36-7fcd-57c5-9f70-54f784982e68"
+          }
+        ]
+      },
+      "id": "1e4257e5-acbf-5f50-a0d5-c5188000afd7"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "11"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "C",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "a1b3ff20-7207-5d06-9eea-4434b9ade2f6"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "7ffb85d5-28c5-5a00-947c-a437ab119701"
+          }
+        ]
+      },
+      "id": "5116b824-4fc5-5f04-a4f0-91fc43d97431"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "14"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "D",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "55f8a26e-100a-5887-8a25-454ce13a6d41"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "1aaf1bdf-45c3-544e-a22f-bf01c9ad8f8a"
+          }
+        ]
+      },
+      "id": "5f4544c3-6316-5e56-bed8-6e38c92b5dde"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

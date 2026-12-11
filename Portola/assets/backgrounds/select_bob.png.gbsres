@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "7b2c990b-9c6b-5660-aac3-cd91920bdcf4",
+  "name": "Portola / select_bob",
+  "symbol": "bg_portola_select_bob",
+  "tileColors": "0250+006+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+00c+048+007e+",
+  "filename": "select_bob.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

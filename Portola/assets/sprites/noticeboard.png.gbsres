@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "name": "Festival Noticeboard",
+  "symbol": "sprite_festival_noticeboard",
+  "states": [
+    {
+      "id": "d938e165-7f6d-50fc-8947-dd67e2e53dc2",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e503430f-6cbd-5f95-81ff-20ad009cf1b6",
+          "frames": [
+            {
+              "id": "3160f2a3-1b0a-55cc-9dfe-ff305c05f4fe",
+              "tiles": [
+                {
+                  "id": "a728ee2d-320d-57be-83b6-dfc35ceb8712",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d4a6a449-f57a-571a-9532-b53170b758f6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16ca9dcf-8e0f-5f91-8595-9ad8d7b2f62a",
+          "frames": [
+            {
+              "id": "f37b5cf0-2c81-5ebe-801f-7e0df6ebafb0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fcecb1a-92e1-515f-9c42-3b7bb2054a57",
+          "frames": [
+            {
+              "id": "41502f10-e200-5b0c-be83-c639e4ae5a28",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb099194-67f9-5d29-acdb-e4d88555b6b3",
+          "frames": [
+            {
+              "id": "11555a2f-ab34-59ea-9074-5d6fd6ab7684",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04ac3490-d1f3-5ed3-8cb4-3e68ed0da512",
+          "frames": [
+            {
+              "id": "3c02ffc8-f9eb-5e02-b82b-04452625369d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27c9eb46-359b-5a62-8c8f-505fab364e71",
+          "frames": [
+            {
+              "id": "c335518d-1312-5683-be59-81f56641b209",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8514d4e-d265-542b-8fee-f07f819ab01d",
+          "frames": [
+            {
+              "id": "bcf5c2f7-536c-57a4-bae8-40b8fd1ca3ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f60841b9-98a6-571e-8402-73b9a3744fb9",
+          "frames": [
+            {
+              "id": "b68ae93c-b16d-5f6c-8e16-49045095013c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "noticeboard.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "54578969b73678ca4425cd3bf3b460ca2f387740"
+}

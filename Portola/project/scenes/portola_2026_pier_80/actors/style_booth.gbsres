@@ -1,0 +1,141 @@
+{
+  "_resourceType": "actor",
+  "id": "316f678b-fd2f-583b-bc2f-b6aaf2c6ca23",
+  "_index": 7,
+  "symbol": "actor_style_booth",
+  "prefabId": "",
+  "name": "Style booth",
+  "coordinateType": "tiles",
+  "x": 6,
+  "y": 44,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "35121bfd-f8e1-41b8-b234-c6fd7ac3a934",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "YOUR AVATAR\nChoose a look.\nChange it later."
+      }
+    },
+    {
+      "id": "5a12cf41-8f1b-435a-bd9f-cfda5a1c6107",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "0",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": false,
+        "cancelOnLastOption": false,
+        "option1": "Cap",
+        "option2": "Cropped hair",
+        "option3": "Bob"
+      }
+    },
+    {
+      "id": "ee223a1a-8563-4359-b8f8-9891e29b88a0",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "0813a5af-009b-4d52-bb00-21f304c586dc",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "5629a5d6-f1df-5d7c-bc85-c8ee9f982971"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "c3c73bca-9d45-4cd8-9cde-e426bcdda2cf",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "f04db3b1-73b6-451f-a62c-7313dae02b83",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "f2ec25af-260d-5860-9c1f-a251ba8055d3"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "993cfef1-a254-45c8-a34a-e315f8f9caef",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "1e4b289a-a07a-4254-a215-f8f64ed6ab05",
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "player",
+              "spriteSheetId": "4db90b99-9579-5cfe-9da8-bba0b1d50496"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

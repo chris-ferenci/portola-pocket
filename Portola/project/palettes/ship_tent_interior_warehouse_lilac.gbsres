@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "a321c0bc-e6b2-5a04-8366-c447879978f0",
+  "name": "Portola Blue",
+  "colors": [
+    "DDF4FF",
+    "4D9FFF",
+    "244FDD",
+    "101D68"
+  ],
+  "defaultName": "Ship Tent interior / Warehouse Lilac",
+  "defaultColors": [
+    "E7DBE8",
+    "C4A9D6",
+    "7E739D",
+    "30334C"
+  ]
+}

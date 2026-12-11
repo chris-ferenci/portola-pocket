@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "4709c4f5-cae1-5c9e-9f28-636fc8799654",
+  "name": "Stage LEDs / chase",
+  "colors": [
+    "A8EBFF",
+    "2379DC",
+    "68DFFF",
+    "0A1E53"
+  ],
+  "defaultName": "Stage LEDs / chase",
+  "defaultColors": [
+    "A8EBFF",
+    "2379DC",
+    "68DFFF",
+    "0A1E53"
+  ]
+}

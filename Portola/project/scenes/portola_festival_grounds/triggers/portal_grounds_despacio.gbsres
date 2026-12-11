@@ -1,0 +1,45 @@
+{
+  "_resourceType": "trigger",
+  "id": "69a53be0-1e04-5abe-bcd9-af1f45628e6b",
+  "_index": 0,
+  "symbol": "trigger_portal_grounds_despacio",
+  "prefabId": "",
+  "name": "Portal / grounds-despacio",
+  "x": 51,
+  "y": 11,
+  "width": 2,
+  "height": 2,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "127",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__portolaEncounterReset": true
+      },
+      "id": "7d9308bc-4176-5181-82f0-c3397f181ef6"
+    },
+    {
+      "id": "eefab41b-698c-5a6f-a677-a6c016886cfb",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "c5483fee-8d62-53ee-b656-a9c2c25312bf",
+        "x": {
+          "type": "number",
+          "value": 4
+        },
+        "y": {
+          "type": "number",
+          "value": 18
+        },
+        "direction": "right",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

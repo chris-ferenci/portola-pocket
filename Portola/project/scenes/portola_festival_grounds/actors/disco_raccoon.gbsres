@@ -1,0 +1,415 @@
+{
+  "_resourceType": "actor",
+  "id": "916dae9a-da9d-507c-a80d-269e6e99716e",
+  "_index": 2,
+  "symbol": "actor_disco_raccoon",
+  "prefabId": "",
+  "name": "Disco raccoon",
+  "coordinateType": "tiles",
+  "x": 59,
+  "y": 22,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "ecd9aa7c-1e33-5383-8b39-07ffe7d5dc3d",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {
+        "__portolaProgress": true
+      },
+      "id": "36b9468a-00bc-5eb1-b0d1-fa454d3fae3e"
+    },
+    {
+      "id": "b5e088a1-b98d-58a2-b82c-4f0632fb292e",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "40"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "123f2cac-ba07-53cd-9c28-9f976679bce2",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The raccoon\nnods.\nYou already have",
+                "the disco badge."
+              ]
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "c542c705-6072-5c20-9da2-5b8d0d582e49",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "A disco raccoon!\nYou found the\nsecret badge."
+            }
+          },
+          {
+            "id": "fadc77ab-81da-57e1-89e3-09d1338dc557",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "40",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "113"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__portolaProgress": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "113",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__portolaProgress": true
+                  },
+                  "id": "05598db9-6605-55a5-bd3e-29987c233369"
+                },
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "90",
+                    "operation": "add",
+                    "other": "val",
+                    "value": 25,
+                    "clamp": true,
+                    "__portolaProgress": true
+                  },
+                  "id": "c948cedc-1172-550f-b2d0-3e9bc29479ac"
+                }
+              ],
+              "false": []
+            },
+            "id": "42755684-845b-54a4-ba8b-677771b45445"
+          },
+          {
+            "id": "e487f48d-9ca9-5372-98d1-8f67e9e69c6e",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Save your trip\nfrom the Enter\nmenu to keep it."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 16,
+        "__portolaProgress": true
+      },
+      "id": "ecb7eb2c-f335-5bba-9e2b-f5b7e659fdce"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "STAMPS",
+        "x": 1,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "770b15cd-5d4f-5ce0-b94a-0e16c1213efa"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "RACCOON",
+        "x": 11,
+        "y": 0,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "2b6562b3-5b33-52dc-a8bf-84884d9d3108"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$0090$ RB",
+        "x": 11,
+        "y": 1,
+        "location": "overlay",
+        "__portolaProgress": true
+      },
+      "id": "02cf2b9d-f7bd-508c-8d77-5bd4632aeb6f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "P",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "593e88dd-930c-590c-ba17-cda933f2e0ab"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 1,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "e316f69e-ada2-54fb-8c94-c91ce277ab6f"
+          }
+        ]
+      },
+      "id": "18642336-b61c-5756-9e8f-7b2f3ea0f6b7"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "W",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "233b6a01-c57e-52d0-9847-490c75efe598"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 3,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "fb1778bb-9c61-5254-ae65-4b520d715e8b"
+          }
+        ]
+      },
+      "id": "8c93813d-7666-5b20-9b98-23e7121e5034"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "12"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "S",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "a35403bf-1eb1-5296-a4ef-6e9e4c5df13a"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 5,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "70d0540b-4aee-5351-b2c6-eb00ad377cfc"
+          }
+        ]
+      },
+      "id": "66291783-737c-556e-aba8-bf1acae92cf8"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "11"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "C",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "8bd92e07-d9e5-5a05-89e2-1d9a6c4eda3a"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 7,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "58491663-1702-5574-aa5b-bf18f7320e60"
+          }
+        ]
+      },
+      "id": "9de64e9b-a511-530f-8ba0-f77b26b5d244"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "14"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__portolaProgress": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "D",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "61dbf2b1-ee7a-5203-81e5-e932c1c03174"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "-",
+              "x": 9,
+              "y": 1,
+              "location": "overlay",
+              "__portolaProgress": true
+            },
+            "id": "336ffe8c-13c8-5401-918d-e4e21969649b"
+          }
+        ]
+      },
+      "id": "89a2102f-8644-5093-abe7-cd8be6e01f22"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

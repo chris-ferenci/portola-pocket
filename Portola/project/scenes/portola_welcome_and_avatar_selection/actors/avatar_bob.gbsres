@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "abb53921-524f-5dcc-9923-8d4a2ea89dde",
+  "_index": 2,
+  "symbol": "actor_avatar_bob",
+  "prefabId": "",
+  "name": "Avatar / Bob",
+  "coordinateType": "tiles",
+  "x": 15,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "4db90b99-9579-5cfe-9da8-bba0b1d50496",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "ad5666d9-c0ac-58be-a252-76b391493e26"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -1,0 +1,211 @@
+{
+  "_resourceType": "actor",
+  "id": "ab699420-954e-5169-b507-eba46aebb4f6",
+  "_index": 3,
+  "symbol": "actor_pier_stage_set_times",
+  "prefabId": "",
+  "name": "Pier Stage set times",
+  "coordinateType": "tiles",
+  "x": 35,
+  "y": 35,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8ae577e4-4c52-5b34-895c-b159c168c884",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "42ea199c-dcc3-4a0e-b4ee-b563f03a5e77",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "c593f208-f7f6-44ed-b68e-6b615881d9f7",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "1",
+        "items": 3,
+        "layout": "menu",
+        "cancelOnB": true,
+        "cancelOnLastOption": false,
+        "option1": "Saturday",
+        "option2": "Sunday",
+        "option3": "Close"
+      }
+    },
+    {
+      "id": "42550656-e40d-4ede-8c7f-c682593e859e",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "3de6b97d-9bd8-47a3-b79a-80e6a7999cae",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "PIER STAGE\nSAT SEP 26\nAll times PDT."
+            }
+          },
+          {
+            "id": "671e3c1e-0c0a-41fa-a7e4-7bb40e75d2b2",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Airwolf Paradise\n13:30-14:30"
+            }
+          },
+          {
+            "id": "7ded5ecd-bc18-47d1-afa4-6a6e906e3192",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Gelli Haha\n14:40-15:30"
+            }
+          },
+          {
+            "id": "1dc3e349-ce6c-4f54-80f2-53726a9bd818",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Oskar Med K\n15:40-16:30"
+            }
+          },
+          {
+            "id": "324c0c95-bdaa-4fc7-b550-a7748e3426be",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Fcukers\n16:40-17:30"
+            }
+          },
+          {
+            "id": "8658fd60-3c89-4a27-91c4-3179e3213875",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Tove Lo\n17:40-18:30"
+            }
+          },
+          {
+            "id": "043cdd31-62e4-4896-a9dd-11cf1e10dc8a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Robyn\n19:10-20:10"
+            }
+          },
+          {
+            "id": "c35349fe-5e08-4c86-81d5-8967716c15fc",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Dog Blood\n21:00-22:15"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "f5c3272e-c1ba-4fa3-9470-947bf00a84b3",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "b06858e1-e10a-4c98-bae2-a880cbb6475c",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "PIER STAGE\nSUN SEP 27\nAll times PDT."
+            }
+          },
+          {
+            "id": "900235db-b79b-4266-9846-e90ba94adf7a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Clearcast\n13:30-14:20"
+            }
+          },
+          {
+            "id": "fc3b530e-5079-4490-a9b7-b176a899df9c",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Mind Enterprises\n14:30-15:20"
+            }
+          },
+          {
+            "id": "19c305db-f124-4aa4-980c-a5652c4eac89",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Channel Tres\n15:30-16:20"
+            }
+          },
+          {
+            "id": "6857ef84-20de-430c-9604-ab005117eebf",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "SG Lewis live\n16:30-17:25"
+            }
+          },
+          {
+            "id": "aded06bc-3edf-4dd5-aa02-6345a74701f9",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Mochakk\n17:35-18:35"
+            }
+          },
+          {
+            "id": "d570981c-410d-4a66-bebb-abdac8d568a1",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Zara Larsson\n19:05-20:05"
+            }
+          },
+          {
+            "id": "eecebeaf-24e6-4434-91eb-a403fe6e07a1",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Swedish House\nMafia\n20:45-22:00"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

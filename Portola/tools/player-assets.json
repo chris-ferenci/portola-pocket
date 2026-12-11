@@ -1,0 +1,192 @@
+{
+  "styles": [
+    {
+      "id": "3216dd70-0634-5cfe-a3e9-a4ea007c6cd1",
+      "name": "Festival cap",
+      "sourcePath": "artwork/player-v2/cap.png",
+      "assetPath": "assets/sprites/festival_cap_v2.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-v2/cap.json",
+        "sourceSha256": "97c90705c4f10e38ba72ed16f4b29e6f45d73f3487906401c2b1c0687cb1693a",
+        "metadataSha256": "69304c8a1ae8457f2a5868e80456e179365cb4a0c9794fcbc16a8b66c6188111"
+      }
+    },
+    {
+      "id": "59bbaf5d-9696-5377-aac6-2bdf65faf6cf",
+      "name": "Festival crop",
+      "sourcePath": "artwork/player-v2/crop.png",
+      "assetPath": "assets/sprites/festival_crop_v2.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-v2/crop.json",
+        "sourceSha256": "1d749e5a4b9417f6b4866cd0c7effa21894a6c3598230ba84256cd8370cefbe5",
+        "metadataSha256": "529f86e7f5baf4eb67be7e9e15da6e1284b0e72a2a2d523606afee5aeabb2fee"
+      }
+    },
+    {
+      "id": "8d461d6e-f3bd-50d2-b7dd-4a2594a234c6",
+      "name": "Festival bob",
+      "sourcePath": "artwork/player-v2/bob.png",
+      "assetPath": "assets/sprites/festival_bob_v2.png",
+      "sprite": {
+        "profile": "native_metadata",
+        "metadataPath": "artwork/player-v2/bob.json",
+        "sourceSha256": "28122a3f498feca0e07239e184b2bb3c32be7b706051d62d3aa0882f8bc38412",
+        "metadataSha256": "c30bd60ee2a0c4da2a8feb95c51794fb2736f2b4c895e86fc40eefe2386b7eeb"
+      }
+    }
+  ],
+  "palettes": [
+    {
+      "id": "0d3ed9d1-1ee6-58d2-9d0a-cb7513ab65b9",
+      "name": "Player portrait / Light",
+      "colors": [
+        "D8F8FF",
+        "FFD7B0",
+        "C58B68",
+        "17243F"
+      ]
+    },
+    {
+      "id": "f6472fbd-e1ab-5232-86ce-af2d42062ba9",
+      "name": "Player sprite / Light",
+      "colors": [
+        "FFD7B0",
+        "C58B68",
+        "C58B68",
+        "17243F"
+      ]
+    },
+    {
+      "id": "45d36e29-8cdd-5c52-943e-8e70054a830a",
+      "name": "Player portrait / Warm",
+      "colors": [
+        "D8F8FF",
+        "D49A70",
+        "965C45",
+        "17243F"
+      ]
+    },
+    {
+      "id": "9cb71472-f34d-523a-9909-916928fdd6ce",
+      "name": "Player sprite / Warm",
+      "colors": [
+        "D49A70",
+        "965C45",
+        "965C45",
+        "17243F"
+      ]
+    },
+    {
+      "id": "6cfbb3ff-8eec-550d-8bab-5e30230b11f3",
+      "name": "Player portrait / Deep",
+      "colors": [
+        "D8F8FF",
+        "A96C50",
+        "6F4039",
+        "17243F"
+      ]
+    },
+    {
+      "id": "0935d93b-f692-554f-8324-663db541b376",
+      "name": "Player sprite / Deep",
+      "colors": [
+        "A96C50",
+        "6F4039",
+        "6F4039",
+        "17243F"
+      ]
+    },
+    {
+      "id": "60147d9a-ed14-5439-a2b0-020c8bc25bc8",
+      "name": "Player portrait / Portola",
+      "colors": [
+        "D8F8FF",
+        "5EDFFF",
+        "217CE5",
+        "17243F"
+      ]
+    },
+    {
+      "id": "a5868387-3e0c-5fc0-9f4f-253bc1461e33",
+      "name": "Player sprite / Portola",
+      "colors": [
+        "5EDFFF",
+        "217CE5",
+        "217CE5",
+        "17243F"
+      ]
+    },
+    {
+      "id": "b28a85aa-43ed-533a-a18f-e41724d71296",
+      "name": "Player portrait / Coral",
+      "colors": [
+        "D8F8FF",
+        "FFBB8A",
+        "E66662",
+        "17243F"
+      ]
+    },
+    {
+      "id": "9451d483-d5b1-57bd-826e-41504aa77273",
+      "name": "Player sprite / Coral",
+      "colors": [
+        "FFBB8A",
+        "E66662",
+        "E66662",
+        "17243F"
+      ]
+    },
+    {
+      "id": "d14e0fef-81e8-5c64-a098-bf7845758830",
+      "name": "Player portrait / Mint",
+      "colors": [
+        "D8F8FF",
+        "A7F0C6",
+        "389C9B",
+        "17243F"
+      ]
+    },
+    {
+      "id": "c628eb8d-422e-5b79-a17b-7a7b62ad070d",
+      "name": "Player sprite / Mint",
+      "colors": [
+        "A7F0C6",
+        "389C9B",
+        "389C9B",
+        "17243F"
+      ]
+    },
+    {
+      "id": "9bb557b6-7cec-5e29-9c78-7478390ef745",
+      "name": "Player portrait / Night",
+      "colors": [
+        "D8F8FF",
+        "A4B9EA",
+        "5265A7",
+        "17243F"
+      ]
+    },
+    {
+      "id": "3acecc13-66b6-5454-9612-49b5ce680969",
+      "name": "Player sprite / Night",
+      "colors": [
+        "A4B9EA",
+        "5265A7",
+        "5265A7",
+        "17243F"
+      ]
+    },
+    {
+      "id": "84eab1d5-0361-5939-87f0-5006f18dc291",
+      "name": "Pocket ice UI",
+      "colors": [
+        "D8F8FF",
+        "6ED7EF",
+        "287FC0",
+        "10264A"
+      ]
+    }
+  ]
+}
